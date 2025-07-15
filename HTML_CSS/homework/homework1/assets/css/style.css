@@ -1,0 +1,244 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #fafbff;
+    color: #222;
+}
+
+.hero-section {
+    margin: 40px 0 60px 0;
+}
+.hero-section h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 32px;
+    font-weight: 600;
+}
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+ .row {
+    width: 100%;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.col-4 {
+    width: calc((100% / 3) - (24px * 2 / 3));
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px 24px;
+    transition: 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+.card:hover{
+    background: linear-gradient(to right, #4e8cff, #6C63FF);
+    transform: scale(1.02);
+}
+
+.icon{
+    width: 50px;
+    height: 50px;
+    background-color: #e4ecfb;
+    border-radius: 3px;
+    margin-bottom: 15px;
+    align-content: center;
+    text-align: center;
+}
+
+.icon i{
+    color: #6C63FF;
+}
+.card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+.card p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 18px;
+}
+.card a {
+    color: #6C63FF;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.card a:hover{
+      color: #4e8cff;
+}
+
+.solutions-section {
+    
+    background: #fff;
+    padding: 60px 0;
+}
+.solutions-container {
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    padding: 0 18px;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.solutions-content {
+  flex: 1;
+}
+.solutions-content h2 {
+    font-size:32px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+.solutions-content p {
+    color: #666;
+    margin-bottom: 28px;
+}
+.solutions-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.solutions-grid .list {
+    background: #f6f7fb;
+    border: none;
+    display: inline-block;
+    width: 200px;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 16px;
+    color: #222;
+    cursor: pointer;
+    transition: 0.2s; 
+    align-items: center;
+}
+.solutions-grid .list-menu {
+    background: linear-gradient(to right, #4e8cff, #6C63FF);
+    color: #fff;
+    font-weight: 600;
+}
+.solutions-grid .list:hover {
+    background: linear-gradient(to right, #4e8cff, #6C63FF);
+    color: #fff;
+}
+.stats-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #6C63FF;
+    padding: 20px 60px;
+    gap: 24px;
+}
+.stat {
+    flex: 1;
+    text-align: center;
+}
+
+.stat h3 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.stat p {
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.95;
+}
+
+.portfolio-section {
+    background: #fff;
+    padding: 60px 0 80px 0;
+}
+.portfolio-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.portfolio-label {
+    color: #6C63FF;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+.portfolio-header h2 {
+    font-size:30px;
+    font-weight: 700;
+}
+.portfolio-header h2 span {
+    color: #222;
+    font-weight: 500;
+}
+.portfolio-filters {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+    list-style: none;
+}
+.portfolio-filters .list {
+    background: #f6f7fb;
+    display: block;
+    width: 140px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #222;
+    font-weight: 500;
+    transition:  0.2s;
+    text-align: center;
+}
+.portfolio-filters .active{
+    background: linear-gradient(to right, #4e8cff, #6C63FF);
+    color: #fff;
+}
+.portfolio-filters .list:hover {
+    background: linear-gradient(to right, #4e8cff, #6C63FF);
+    color: #fff;
+}
+.portfolio-gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+ .portfolio-gallery .icon{
+    width: 40px;
+    height:50px;
+    position: absolute;
+    top: 30%;
+    bottom:-40px ;
+    background: rgba(136, 74, 74, 0.8);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+}
+.portfolio-item{
+    width:300px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #fff;
+}
+.portfolio-item img {
+    width: 100%;
+    display: block;
+}

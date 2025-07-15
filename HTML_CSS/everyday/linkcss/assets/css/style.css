@@ -1,0 +1,14 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 18px;
+    font-family: poppins;
+    padding: 20px auto;
+}
+.container{
+    width: 1200px;
+    background-color: aquamarine;
+}

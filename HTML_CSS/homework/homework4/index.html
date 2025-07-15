@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Position Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    .box {
+      width: 200px;
+      height: 100px;
+      color: white;
+      padding: 10px;
+      margin: 20px;
+    }
+
+    .static {
+      background-color: gray;
+      position: static;
+    }
+
+    .relative {
+      background-color: green;
+      position: relative;
+      top: 20px;
+      left: 20px;
+    }
+
+    .absolute-container {
+      position: relative;
+      height: 200px;
+      background-color: #eee;
+    }
+
+    .absolute {
+      background-color: red;
+      position: absolute;
+      top: 90px;
+      right: 90px;
+    }
+
+    .fixed {
+      background-color: blue;
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      z-index: 999;
+    }
+
+    .sticky-container {
+      height: 600px;
+      padding-top: 50px;
+    }
+
+    .sticky {
+      background-color: orange;
+      position: sticky;
+      top: 0;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="box static">Position: Static</div>
+
+  <div class="box relative">Position: Relative</div>
+
+  <div class="absolute-container">
+    <div class="box absolute">Position: Absolute</div>
+  </div>
+
+  <div class="box fixed">Position: Fixed</div>
+
+  <div class="sticky-container">
+    <div class="box sticky">Position: Sticky (Scroll down)</div>
+    <p>Scroll down to see sticky effect...</p>
+    <p style="height: 1000px;">Long content here to enable scroll</p>
+  </div>
+
+</body>
+</html>

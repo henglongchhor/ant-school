@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    background: transparent;
+}
+
+.row { 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.col-8 {
+    width: calc((100% - 15px) * 8 / 12);
+    margin-bottom: 32px;
+}
+
+.col-4 {
+    width: calc((100% - 15px) * 4 / 12);
+    margin-bottom: 32px;
+}
+
+.card {
+    display: flex;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    overflow: hidden;
+    height: 320px;
+    align-items: stretch;
+}
+
+.card img {
+    width: 50%;
+    object-fit: cover;
+    height: 100%;
+    display: block;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px;
+    width: 50%;
+}
+
+.image {
+    background: none;
+    padding: 0;
+}
+
+.image .card {
+    background: url(../image/aside-left.jpg) ;
+    color: #fff;
+    min-height: 320px;
+    position: relative;
+}
+
+.image .description {
+    background: rgba(0,0,0,0.4);
+    width: 100%;
+    padding: 32px;
+}
+
+.des {
+    background: #1da1f2;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+
+
+.des .description {
+    width: 100%;
+    padding: 32px;
+}
+
+.hero-section {
+    margin: 30px auto;
+    font-family: 'Lato', Arial, sans-serif;
+    font-size: 16px;
+    background: #f4f4f6;
+    padding: 40px 0;
+}

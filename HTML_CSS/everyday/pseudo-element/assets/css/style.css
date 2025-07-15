@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+::selection{
+    background-color: teal;
+    color: #fff;
+}
+.wrapper{
+    width: 1000px;
+    height: auto;
+    padding: 20px;
+    margin: 100px auto;
+    line-height: 30px;
+    font-size: 18px;
+    background-color: #ddd;
+    border-radius: 25px;
+}
+.wrapper p::first-line{
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 34px;
+}
+.wrapper h3::first-letter{
+    font-size: 70px;
+    float: left;
+    color: blue;
+    line-height: 70px;
+    text-shadow: 0px 0px 5px rgb(38, 0, 255);
+}
+.wrapper ul {
+    list-style-type: none;
+}
+.wrapper ul li a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+}
+.wrapper ul li a::before{
+    content: "=> ";
+}
+.card{
+    width: 300px;
+    position: relative;
+    height: 300px;
+    margin: 100px auto;
+    background-color: #ddd;
+    border-radius: 25px;
+}
+.card::before{
+    content: '';
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    position: absolute;
+    top: 30px;
+    left: -15px ;
+    transform: rotate(45deg);
+}
+.web-solution li{
+    width: 50%;
+    height: 50px;
+    margin: 20px auto;
+    position: relative;
+    border-radius: 10px;
+    list-style-type: none;
+    align-content: center;
+    border: 1px solid red;
+    overflow: hidden;
+}
+.web-solution li span{
+    position: relative;
+}
+.web-solution li::before{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: blue;
+    position: absolute;
+    border-radius: 10px;
+    left: -100%;
+    top: 0;
+    transform: 3s;
+}
+.web-solution li:hover::before{
+    left: 0;
+}
+

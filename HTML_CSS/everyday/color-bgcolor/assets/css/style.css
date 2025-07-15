@@ -1,0 +1,37 @@
+*
+{
+    padding: 0;
+    margin: 0;box-sizing: border-box;
+}
+.bg{
+    width: 1200px;
+    height: 450px;
+    margin: 100px auto;
+    background: linear-gradient(to right, #875fff, #feb47b , #5fffa4 , #e60f0f);
+}
+.bg1{
+    width: 1200px;
+    height: 450px;
+    margin: 100px auto;
+    background: repeating-linear-gradient(to right,green 0,green 50px,yellow 0, yellow 100px ,red 0 ,red 150px);
+}
+.card{
+    width: 1200px;
+    height: 450px;
+    margin: 100px auto;
+    background-image: url(../image/aside-right.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #ddd;
+}
+.container{
+    width: 100%;
+    color: #fff;
+    font-size: 18px;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    box-sizing: border-box;
+    align-items: flex-end;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.2));
+}

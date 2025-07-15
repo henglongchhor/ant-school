@@ -1,0 +1,131 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header {
+  border-bottom: 1px so;
+}
+.container {
+  width: 1200px;
+  font-family: sans-serif;
+  margin: auto;
+}
+.container .navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container .navbar .menu-area {
+  display: flex;
+  list-style-type: none;
+}
+.container .navbar .menu-area .menu-list {
+  padding: 20px 0px;
+  display: block;
+}
+.container .navbar .menu-area .menu-list .menu-link {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 10px;
+}
+.container .navbar .menu-area .menu-list .menu-link i {
+  font-size: 10px;
+  margin-left: 1px;
+}
+.container .navbar .option .log-in,
+.get-quotes {
+  text-decoration: none;
+}
+.container .navbar .option .log-in {
+  width: 200px;
+  padding: 13px 20px;
+  background-color: rgba(94, 135, 235, 255);
+  border-radius: 25px;
+  color: #fff;
+}
+.container .navbar .option .get-quotes {
+  margin-left: 20px;
+  padding: 13px 35px;
+  background-color: rgba(94, 135, 235, 255);
+  border-radius: 25px;
+  color: #fff;
+}
+/* style dropdown */
+.container .navbar .menu-area .dropdown {
+    position: relative;
+}
+.container .navbar .menu-area .dropdown .menu-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    width: 200px;
+    background: #fff;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    border-radius: 0 0 8px 8px;
+    transform: 3s;
+}
+.container .navbar .menu-area .dropdown:hover >.menu-dropdown {
+  background-color: #e4b6b6;
+    display: block;
+}
+
+
+/* general */
+.container .navbar .menu-area .dropdown .menu-dropdown .menu-list {
+    list-style-type: none;
+    padding: 0px 0px;
+}
+
+.container .navbar .menu-area .dropdown .menu-dropdown .menu-link {
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    font-weight: 500;
+    margin: 0;
+    border-bottom: 1px solid #e4b6b6;
+    transition: 0.3s ;
+}
+.container .navbar .menu-area .dropdown .menu-list:hover> .menu-link {
+    color: #333;
+    background-color: aquamarine;
+    border-radius: 5px;
+}
+
+.container .navbar .menu-area .dropdown .menu-dropdown .menu-list:last-child .menu-link {
+    border-bottom: none;
+}
+
+/* end general*/
+
+
+.container .navbar .menu-area .dropdown .menu-dropdown1{
+  display: block;
+  top: 0;
+  display: none;
+  background-color: #fff;
+  position: absolute;
+  left: 200px;
+  width: 200px;
+  top: 0%;
+}
+.container  .menu-area .dropdown .menu-dropdown .menu-list:hover .menu-dropdown1{
+  display: block;
+}
+
+.container .navbar .menu-area .dropdown .menu-dropdown2{
+  display: block;
+  top: 0;
+  display: none;
+  background-color: #fff;
+  position: absolute;
+  left: 200px;
+  width: 200px;
+  top: 0%;
+}
+.container  .menu-area .dropdown .menu-dropdown1 .menu-list:hover .menu-dropdown2{
+  display: block;
+}

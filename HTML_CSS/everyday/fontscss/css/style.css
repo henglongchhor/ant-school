@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family:BitcountGridDouble ;
+    src: url(../fonts/BitcountGridDouble-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf);
+}
+.content{
+    width: 600px;
+    height: auto;
+    margin: 200px auto;
+    /* padding: 30px; */
+    border: 2px solid rgb(42, 203, 107);
+    line-height: 25px;
+    font-style: italic;
+    background-color: #ddd;
+    font-size: large;
+    text-transform: capitalize;
+    border-radius: 3px;
+    font-weight: 400;
+    font-family: BitcountGridDouble;
+    /* font-variant: small-caps; */
+    word-spacing: 10px;
+    letter-spacing: 5px;
+    /* word-wrap: break-word; */
+    word-break: break-all;
+
+    text-shadow: 0px 0px 3px red;
+
+    
+}
+h3 ,p{
+    margin-bottom: 1rem;
+}
+.content p{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* ចូលបន្ទាត់ */
+    text-indent: 20px; 
+}
+
+
+.card{
+    width: 33.33%;
+    margin: 100px auto;
+    border-radius: 10px;
+    border: 1px solid red;
+}
+.card img{
+    width: 100%;
+    border-radius: 10px 10px 0 0 ;
+}
+.card .card-body{
+    padding: 10px 15px;
+}
+.card .card-body p{
+    line-height: 25px;
+    font-size: 17px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+}

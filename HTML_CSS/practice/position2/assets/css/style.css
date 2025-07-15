@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-section {
+  width: 1200px;
+  margin: 50px auto;
+}
+
+.row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  margin-inline: 10px;
+}
+
+.col-4 {
+  width: calc(100% / 3);
+  padding-inline: 10px;
+}
+
+.card {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden; /* Fix: enable overlay containment */
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.image {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.box-overlay {
+  position: absolute;
+  width: calc(100% - 50px);
+  height: 100px;
+  padding: 20px;
+  left: 25px;
+  bottom: 20px;
+  opacity: 0; /* Hidden by default */
+  pointer-events: none; /* Prevent interaction when hidden */
+  background-color: rgba(127, 255, 212, 0.8); 
+  transition: all 0.4s ease;
+  border-radius: 8px;
+}
+
+.card:hover .box-overlay {
+  opacity: 1;
+  bottom: 40px;
+  pointer-events: auto;
+}
+
+
+
+
+/* ---------------------------------*/
+
+
+
+.btu-section{
+  width:1200px ;
+  margin: auto;
+  background-color: pink;
+}
+.menu-btn{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style-type: none;
+}
+.list-btn{
+  margin-left: 20px;
+  position: relative;
+  padding: 10px 20px;
+  display: block;
+  width: 150px;
+  overflow: hidden;
+  text-align: center;
+  background-color: aliceblue;
+  border-radius: 5px;
+}
+
+.bg-btn{
+  position: absolute;
+  width: 100%;
+  left: -100%;
+  top: 0;
+  bottom: 0;
+  opacity: 0;
+  height: 100%;
+  background-color: blueviolet;
+  transition: 1s;
+}
+.list-btn:hover span{
+  color: aliceblue;
+  margin-left: 5px;
+}
+.list-btn:hover .bg-btn{
+  opacity: 1;
+  left: 0;
+}

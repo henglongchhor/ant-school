@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+   width: 1200px;
+   height: 3000px;
+   margin: 20px auto;
+   background-color: rgba(0, 0, 0, 0.1);
+   border-radius: 5px;
+}
+.container h1{
+    text-align: center;
+    padding: 15px 0;
+}
+.container .navbar{
+    width: calc(100% + 40px);
+    height: 70px;
+    margin-left: -20px;
+    background-color: black;
+    border-top: 3px solid green;
+    padding:0 40px;
+    position: relative;
+}
+.container .navbar::before{
+    content: '';
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 20px 20px 0;
+    top: 102%;
+    left: 0;
+    position: absolute;
+    border-color: transparent #000000 transparent transparent;
+    display: block;
+}
+.container .navbar::after{
+    content: '';
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 20px 20px 0 0;
+    border-color: #000000 transparent transparent transparent;
+    top: 102%;
+    right: 0;
+    position: absolute;
+    display: block;
+}
+.container .navbar .menu-area{
+    list-style-type: none;
+    display: flex;
+}
+.container .navbar .menu-area .menu-list {
+    position: relative;
+    transition:0.3s;
+}
+
+.container .navbar .menu-area .menu-list:hover .menu-link{
+    transform: translateY(-23px); 
+    background-color: #484848;
+    border-bottom:3px solid green;
+    border-left:3px solid green;
+    border-right:3px solid green;
+    border-radius: 5px;
+    margin-left: 5px;
+    transition: 0.2s;
+}
+
+.container .navbar .menu-area .menu-list:hover::before,
+.container .navbar .menu-area .menu-list:hover::after {
+    display: block;
+}
+
+.container .navbar .menu-area .menu-list::before
+{
+    content: '';
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 0 20px 20px;
+    border-color: transparent transparent #000000 transparent;
+    display: none;
+    top: 0;
+    position: absolute;
+    left: -20px;
+}
+.container .navbar .menu-area .menu-list::after
+{
+    content: '';
+    width: 0;
+    height: 0;
+    display: none;
+    border-style: solid;
+    border-width: 20px 0 0 20px;
+    border-color: transparent transparent transparent #000000;
+    position: absolute;
+    top: 0px;
+    right:-20px ;
+}
+.container .navbar .menu-area .menu-list .menu-link{
+    text-decoration: none;
+    color: #fff;
+    padding: 23px 35px;
+    display: block;
+}
