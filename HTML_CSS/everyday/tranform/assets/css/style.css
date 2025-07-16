@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.translate{
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: aquamarine;
+    transform: translate(50px ,30px);
+}
+.scale{
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: rgb(172, 56, 133);
+    transform: scale(1);
+    transition: 0.3s;
+}
+.scale:hover{
+    transform: scale(1.2);
+}
+
+.card{
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+.card img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+.card:hover img{
+    transform: scale(1.2) rotate(45deg);
+}
+.skew-box{
+    padding: 10px;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: rgb(244, 157, 215);
+    transform: skewX(-30deg);
+    border-radius: 10px;
+}
+
+.project-box
+{
+    width: 400px;
+    height: 300px;
+    margin: 20px auto;
+    position: relative;
+    background-color: rgb(92, 247, 255);
+    overflow: hidden;
+    border-radius: 10px;
+}
+.bg-skew::before{
+    content: '';
+    background-color: yellow;
+    width: 400px;
+    height: 300px;
+    transform: skewY(80deg);
+    position: absolute;
+    transform-origin: left top;
+}
+
+.bg-skew::after{
+    content: '';
+    background-color: yellow;
+    width: 400px;
+    height: 300px;
+    transform: skewX(83deg);
+    position: absolute;
+    transform-origin: left top;
+}

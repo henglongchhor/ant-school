@@ -2,129 +2,149 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
 }
 
+/* Logo area */
 .container .logo {
   width: 100%;
   height: auto;
-  background-color: black;
+  background-color: #181818;
   padding: 15px 0 15px 50px;
+  display: flex;
+  align-items: center;
 }
 .container .logo img {
   width: 80px;
   height: 80px;
   border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
+/* Navbar */
 .container .navbar {
   width: 100%;
   height: auto;
-  background-color: red;
+  background-color: #ff193d;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 .container .navbar .menu-area {
   width: 100%;
   height: auto;
   display: flex;
   list-style-type: none;
+  justify-content: flex-start;
+}
+.container .navbar .menu-area .menu-list {
+  margin-right: 8px;
 }
 .container .navbar .menu-area .menu-link {
   text-decoration: none;
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 700;
   color: #fff;
-  padding: 10px 30px;
+  padding: 12px 28px;
   display: block;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+.container .navbar .menu-area .menu-link:hover {
+  background: #d80c2a;
 }
 .container .navbar .menu-area .menu-link i {
   margin-right: 10px;
 }
 
+/* Main section */
 .hero-section {
-  background-color: #fff;
+  background-color: #fafafa;
 }
 .hero-section .container {
   width: 1200px;
   height: auto;
-  margin: 10px auto;
+  margin: 24px auto;
   background-color: #fff;
   padding: 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
 }
 .hero-section .container .row {
   display: flex;
   width: 100%;
   height: auto;
   padding: 0;
-  gap: 10px;
+  gap: 24px;
 }
 .hero-section .container .row .col-9 {
-  width: calc((100% * 9) / 12 - 5px);
+  width: calc((100% * 9) / 12 - 12px);
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 .hero-section .container .row .col-9 .card {
   width: 100%;
   height: 300px;
   display: flex;
   position: relative;
-  margin-bottom: 16px;
   background: #f8f8f8;
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
-.hero-section .container .row .col-9 .card .image-left {
-  width: 60%;
-  height: 100%;
-  position: relative;
-}
-.hero-section .container .row .image-left img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.hero-section .container .row .col-9 .card .desc-left {
-  width: 40%;
-  height: 100%;
-  padding: 24px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #fff;
-  position: relative;
-}
-
+.hero-section .container .row .col-9 .card .image-left,
 .hero-section .container .row .col-9 .card .image-right {
-  width: 40%;
-  height: 100%;
   position: relative;
+  flex: 1 1 0;
+  height: 100%;
+  min-width: 0;
 }
+.hero-section .container .row .image-left img,
 .hero-section .container .row .image-right img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
+.hero-section .container .row .col-9 .card .desc-left,
 .hero-section .container .row .col-9 .card .desc-right {
-  width: 60%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
   height: 100%;
-  padding: 24px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #fff;
-  position: relative;
-}
-
-.hero-section .container .row .col-3 {
-  width: calc((100% * 3) / 12);
-  height: 300px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  justify-content: flex-end;
+  padding: 24px;
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 0.7) 100%);
+  z-index: 2;
+  pointer-events: none;
+}
+.hero-section .container .row .col-9 .card .desc-left h2,
+.hero-section .container .row .col-9 .card .desc-right h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+
+/* Sidebar cards */
+.hero-section .container .row .col-3 {
+  width: calc((100% * 3) / 12);
+  height: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 .hero-section .container .row .col-3 .card {
   width: 100%;
   height: 100%;
-  background-color: #ddd;
+  background-color: #e0e0e0;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   margin-bottom: 0;
@@ -133,12 +153,15 @@
 .container .empty {
   width: 100%;
   height: 500px;
-  background-color: #ddd;
-  border-top: 2px solid blue;
+  background-color: #eee;
+  border-top: 2px solid #1976d2;
 }
 .container h4 {
   display: inline-block;
   padding: 10px 20px;
-  background-color: rgb(189, 189, 247);
+  background-color: #e3e6fc;
   border-radius: 3px;
+  color: #222;
+  font-weight: 600;
+  margin-top: 24px;
 }
