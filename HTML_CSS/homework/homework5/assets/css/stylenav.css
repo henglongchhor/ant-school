@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 header {
-  border-bottom: 1px so;
+  border-bottom: 1px solid red;
 }
 .container {
   width: 1200px;
@@ -68,8 +68,8 @@ header {
     border-radius: 0 0 8px 8px;
     transform: 3s;
 }
-.container .navbar .menu-area .dropdown:hover >.menu-dropdown {
-  background-color: #e4b6b6;
+.container .navbar .menu-area .dropdown:hover .menu-dropdown {
+    background-color: #ffe8e8;
     display: block;
 }
 

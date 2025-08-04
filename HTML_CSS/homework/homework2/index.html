@@ -9,18 +9,17 @@
   </head>
   <body>
     <header class="header">
-      <nav class="navbar">
+      <div class="container">
+       <nav class="navbar">
         <div class="logo">
           <img src="assets/image/navbar-logo.svg" alt="Logo" />
         </div>
         <ul class="menu-list">
-          <li class="menu-item"><a href="#">Services</a></li>
-          <li class="menu-item"><a href="#">Portfolio</a></li>
           <li class="menu-item"><a href="#">About</a></li>
-          <li class="menu-item"><a href="#">Team</a></li>
           <li class="menu-item"><a href="#">Contact</a></li>
         </ul>
-      </nav>
+       </nav>
+      </div>
     </header>
     <main>
       <section class="hero-section">
@@ -37,87 +36,185 @@
       </section>
       
       <section class="services-section">
-        <h2 class="section-title">SERVICES</h2>
-        <p class="section-desc">Lorem ipsum dolor sit amet consectetur.</p>
-        <div class="services-row">
-          <div class="service-col">
-            <div class="service-icon"><i class="fa-solid fa-bars"></i></div>
-            <h3 class="service-title">E-Commerce</h3>
-            <p class="service-desc">
+      <div class="container">
+        <div>
+            <h2 class="section-title">SERVICES</h2>
+            <p class="section-desc">Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+        <div class="row">
+          <div class="col-4">
+            <div class="card cars-service">
+              <div class="service-icon"><i class="fa-solid fa-bars"></i></div>
+              <h3 class="service-title">E-Commerce</h3>
+              <p class="service-desc">
               Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima
               maxime quam architecto quo inventore harum ex magni, dicta
               impedit.
-            </p>
+              </p>
+            </div>
           </div>
-          <div class="service-col">
-            <div class="service-icon"><i class="fa-solid fa-laptop"></i></div>
-            <h3 class="service-title">Responsive Design</h3>
-            <p class="service-desc">
+          <div class="col-4">
+            <div class="card cars-service">
+              <div class="service-icon"><i class="fa-regular fa-bell"></i></div>
+              <h3 class="service-title">E-Commerce</h3>
+              <p class="service-desc">
               Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima
               maxime quam architecto quo inventore harum ex magni, dicta
               impedit.
-            </p>
+              </p>
+            </div>
           </div>
-          <div class="service-col">
-            <div class="service-icon"><i class="fa-solid fa-lock"></i></div>
-            <h3 class="service-title">Web Security</h3>
-            <p class="service-desc">
+          <div class="col-4">
+            <div class="card cars-service">
+              <div class="service-icon"><i class="fa-regular fa-house"></i></div>
+              <h3 class="service-title">E-Commerce</h3>
+              <p class="service-desc">
               Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima
               maxime quam architecto quo inventore harum ex magni, dicta
               impedit.
-            </p>
+              </p>
+            </div>
           </div>
+        </div>
         </div>
       </section>
       
       <section class="portfolio-section">
-        <h2 class="section-title">PORTFOLIO</h2>
-        <p class="section-desc">Lorem ipsum dolor sit amet consectetur.</p>
-        <div class="portfolio-row">
-          <div class="portfolio-cols">
-            <img src="assets/image/portfolio/1.jpg" alt="Threads" />
+        <div class="container">
+            <div class="main-title">
+              <h2>PORTFOLIO</h2>
+              <Lorem>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+        <div class="row">
+          <div class="col-4">
+            <div class="card portfolio-item">
+            <img src="assets/image/portfolio/1.jpg" alt="Threads">
+            <div class="portfolio-caption">
+              <h3>Threads</h3>
+              <p>Illustration</p>
+            </div>
+            </div>
+          </div>
+          
+          <div class="col-4">
+            <div class="card portfolio-item">
+            <img src="assets/image/portfolio/2.jpg" alt="">
             <div class="portfolio-caption">
               <h3>Threads</h3>
               <p>Illustration</p>
             </div>
           </div>
-          <div class="portfolio-item">
-            <img src="assets/image/portfolio/2.jpg" alt="Explore" />
+          </div> 
+
+          <div class="col-4">
+            <div class="card portfolio-item">
+            <img src="assets/image/portfolio/3.jpg" alt="Threads">
             <div class="portfolio-caption">
-              <h3>Explore</h3>
-              <p>Graphic Design</p>
+              <h3>Threads</h3>
+              <p>Illustration</p>
             </div>
           </div>
-          <div class="portfolio-item">
-            <img src="assets/image/portfolio/3.jpg" alt="Finish" />
+          </div>
+
+          <div class="col-4">
+            <div class="card portfolio-item">
+            <img src="assets/image/portfolio/4.jpg" alt="Threads">
             <div class="portfolio-caption">
-              <h3>Finish</h3>
-              <p>Identity</p>
+              <h3>Threads</h3>
+              <p>Illustration</p>
             </div>
           </div>
-          <div class="portfolio-item">
-            <img src="assets/image/portfolio/4.jpg" alt="Lines" />
+          </div>
+
+          <div class="col-4">
+            <div class="card portfolio-item">
+            <img src="assets/image/portfolio/5.jpg" alt="Threads">
             <div class="portfolio-caption">
-              <h3>Lines</h3>
-              <p>Branding</p>
+              <h3>Threads</h3>
+              <p>Illustration</p>
             </div>
           </div>
-          <div class="portfolio-item">
-            <img src="assets/image/portfolio/5.jpg" alt="Southwest" />
+          </div>
+
+          <div class="col-4">
+            <div class="card portfolio-item">
+            <img src="assets/image/portfolio/6.jpg" alt="Threads">
             <div class="portfolio-caption">
-              <h3>Southwest</h3>
-              <p>Website Design</p>
+              <h3>Threads</h3>
+              <p>Illustration</p>
             </div>
           </div>
-          <div class="portfolio-item">
-            <img src="assets/image/portfolio/6.jpg" alt="Window" />
-            <div class="portfolio-caption">
-              <h3>Window</h3>
-              <p>Photography</p>
-            </div>
           </div>
         </div>
+        </div>
       </section>
+
+      <section  class="team-section">
+         <div class="container">
+          <div class="title-team">
+            <h2>Lorem ipsum dolor sit amet.</h2>
+            <p>Lorem ipsum dolor sit.</p>
+          </div>
+           <div class="row">
+
+            <div class="col-4">
+            <div class="card card-team">
+              <img src="assets/image/team/1.jpg" alt="Threads">
+             <div class="about-name">
+               <h3>Threads</h3>
+               <p>Illustration</p>
+               <i class="fa-brands fa-github"></i><i class="fa-brands fa-telegram"></i><i class="fa-brands fa-facebook-messenger"></i>
+             </div>
+            </div>
+            </div>
+
+            <div class="col-4">
+            <div class="card card-team">
+              <img src="assets/image/team/2.jpg" alt="Threads">
+             <div class="about-name">
+               <h3>Threads</h3>
+               <p>Illustration</p>
+               <i class="fa-brands fa-github"></i><i class="fa-brands fa-telegram"></i><i class="fa-brands fa-facebook-messenger"></i>
+             </div>
+            </div>
+            </div>
+
+            <div class="col-4">
+            <div class="card card-team">
+              <img src="assets/image/team/3.jpg" alt="Threads">
+             <div class="about-name">
+               <h3>Threads</h3>
+               <p>Illustration</p>
+               <i class="fa-brands fa-github"></i><i class="fa-brands fa-telegram"></i><i class="fa-brands fa-facebook-messenger"></i>
+             </div>
+            </div>
+            </div>
+
+
+           </div>
+           <p class="des-team">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit accusantium, dolorem fugit laborum nam
+             unde nesciunt ad magnam corporis commodi aut in, modi quibusdam! Quisquam a consequatur omnis laborum et.20</p>
+         </div>
+      </section>
+      <div class="social-media">
+         <div class="container">
+          <ul class="media-list">
+             <li><a href="#"><i class="fa-brands fa-facebook"></i><span>facebook</span></a></li>
+             <li><a href="#">Tix Tok</a></li>
+             <li><a href="#">YouTube</a></li>
+             <li><a href="#">Google</a></li>
+         </ul>
+         </div>
+        <footer>
+          <div class="container">
+          <ul class="media-list footer-list">
+             <li><a href="#">Tix Tok</a></li>
+             <li><a href="#"><i class="fa-brands fa-google"></i><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-linkedin"></i></a></li>
+             <li><a href="#">Google</a></li>
+         </ul>
+         </div>
+        </footer>
+      </div>
     </main>
   </body>
 </html>

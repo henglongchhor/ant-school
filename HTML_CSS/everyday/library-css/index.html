@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Library|CSS</title>
+</head>
+<body>
+
+
+    <div class="navbar ">
+        <div class="container animate__animated animate__rotateIn">
+            <h1 class="navbar-brand animate__animated animate__zoomIn animate__delay-2s animate__slow	2s animate__infinite">logo</h1>
+        </div>
+    </div>
+
+
+<section class="hero-banner">
+ <div class="container">
+          <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">Slide 1</div>
+      <div class="swiper-slide">Slide 2</div>
+      <div class="swiper-slide">Slide 3</div>
+      <div class="swiper-slide">Slide 4</div>
+
+    </div>
+    
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+ </div>
+    </section>
+
+
+
+
+    <section class="blogs">
+        <div class="container">
+            <h1 class="sec-title">Blogs</h1>
+            <p class="sub-title">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim, porro.</p>
+            <div class="row">
+                <div class="col-4">
+                    <div class="card" data-aos="fade-up" data-aos-duration="3000">1</div>
+                </div>
+                <div class="col-4 ">
+                    <div class="card" data-aos="fade-up" data-aos-duration="3000">2</div>
+                </div>
+                <div class="col-4">
+                    <div class="card" data-aos="fade-up" data-aos-duration="3000">3</div>
+                </div>
+                <div class="col-4">
+                    <div class="card" data-aos="fade-up" data-aos-duration="3000">4</div>
+                </div>
+                <div class="col-4">
+                    <div class="card" data-aos="fade-up" data-aos-duration="3000">5</div>
+                </div>
+                <div class="col-4">
+                    <div class="card" data-aos="fade-up" data-aos-duration="3000">6</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blogs">
+        <div class="container">
+            <h1 class="sec-title">Blogs</h1>
+            <p class="sub-title">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim, porro.</p>
+            <div class="row">
+                <div class="col-4">
+                    <div class="card">1</div>
+                </div>
+                <div class="col-4">
+                    <div class="card">2</div>
+                </div>
+                <div class="col-4">
+                    <div class="card">3</div>
+                </div>
+                <div class="col-4">
+                    <div class="card">4</div>
+                </div>
+                <div class="col-4">
+                    <div class="card">5</div>
+                </div>
+                <div class="col-4">
+                    <div class="card">6</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+     <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      loop:true,
+      speed:2000,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+     AOS.init();
+  </script>
+
+  
+</body>
+</html>

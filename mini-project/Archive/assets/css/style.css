@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(90deg, #07233b 1.67%, #041d34 39.95%, #04192d 58.24%, #040e18 80.28%, #050c16 101.48%);
+    color: #707476;
+    color: var(--px-text);
+    font-family: Space Grotesk, sans-serif;
+    overflow-x: hidden;
+}
+
+
+.navbar-expand-lg img {
+    width: 100%;
+    height: 50px;
+}
+
+/* =================[Hero]=================== */
+.hero{
+    padding-top: 100px;
+    position: relative;
+}
+
+.hero .hero-text-box {
+   width: 100%;
+   height: 100%;
+}
+.hero .images{
+    width: 100%;
+    height: 100%;
+}
+.hero .images img{
+    max-width:100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* =======End hero_section */
+
+
+/*========= About Us============= */
+.about-section .about-banner {
+  width: 100%;
+  height: 100%;
+}
+.about-section .about-banner img {
+  max-width: 100%;
+  height: 100%;
+}
+/* About Us Personal */
+.about-personal .card-body {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+
+.about-personal .card-body img {
+  max-width: 100%;
+  height: 100%;
+}
+
+
+/* Projects */
+.project-personal .card-body{
+  width: 100%; 
+  height: 100%;
+}
+.project-personal .card-body img{
+  max-width: 100%;
+  height: 100%;
+}
+/* ===================== */
+div[class*="col-"] {
+  margin-bottom: 20px;
+}
+

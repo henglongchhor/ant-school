@@ -1,0 +1,28 @@
+.c0l-4 {
+  width: calc(100 / 3);
+}
+.c0l-6 {
+  width: calc(100 / 2);
+}
+.about-section .about-banner {
+  width: 100%;
+  height: 100%;
+}
+.about-section .about-banner img {
+  max-width: 100%;
+  height: 100%;
+}
+
+.about-personal .card-body {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+
+.about-personal .card-body img {
+  max-width: 100%;
+  height: 100%;
+}
+div[class*="col-"] {
+  margin-bottom: 20px;
+}

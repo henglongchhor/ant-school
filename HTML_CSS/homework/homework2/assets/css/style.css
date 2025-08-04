@@ -4,47 +4,46 @@
   box-sizing: border-box;
 }
 .header {
-  width: 100vw;
-  height: 80px;
+  width: 100%;
   position: absolute;
-  font-family: poppins;
   font-size: 16px;
   z-index: 10;
   background: transparent;
-  display: flex;
-  align-items: center;
 }
-.navbar {
-  width: 100vw;
-  height: 80px;
-  display: flex;
+.container{
+  max-width: 1400px;
+  margin: auto;
+}
+.header .navbar {
+  display:flex;
   justify-content: space-between;
-  align-items: center;
-  padding: 0 60px;
+  padding: 25px 10px;
 }
-.menu-list {
+.header .logo img {
+  height: 20px;
+  display: block;
+}
+
+.header .navbar .menu-list{
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  list-style: none;
+  list-style-type: none;
 }
-.menu-item {
-  margin: 0 18px;
-}
-.menu-item a {
+
+.header .navbar .menu-list .menu-item a {
   text-decoration: none;
   color: #fff;
   font-weight: 500;
   font-size: 1rem;
+  margin-left: 15px;
   letter-spacing: 1px;
   transition: color 0.2s;
 }
-.menu-item a:hover {
-  color: #ffc107;
+.header .navbar .menu-list .menu-item a:hover{
+  color: #e0a800;
 }
 .hero-section {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100ch;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -54,8 +53,6 @@
 
 .hero-overlay{
   position: absolute;
-  top: 0;
-  left: 0;
   width: 100%;
   height: 100%;
   background: rgba(0, 0, 0, 0.5);
@@ -77,14 +74,14 @@
   align-items: center;
   justify-content: center;
 }
-.small-title {
+.hero-section .small-title {
   font-size: 1.7rem;
   font-style: italic;
   font-weight: 400;
   margin-bottom: 10px;
   color: #ffc107;
 }
-.big-title {
+.hero-section .big-title {
   font-size: 3.2rem;
   font-weight: 700;
   margin-bottom: 30px;
@@ -105,20 +102,19 @@
 .btn a:hover {
   background: #e0a800;
 }
-.header .logo img {
-  height: 20px;
-  display: block;
-}
 
 .services-section {
-  width: 100vw;
   background: #fff;
-  padding: 80px 0 60px 0;
+}
+.services-section .cars-service{
+  padding-bottom: 70px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
 }
 .section-title {
+  margin-top: 30px;
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 8px;
@@ -132,94 +128,175 @@
   margin-bottom: 40px;
   text-align: center;
 }
-.services-row {
+.row {
   display: flex;
   flex-direction: row;
   justify-content: center;
-  gap: 40px;
-  width: 100%;
-  max-width: 1100px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
-.service-col {
-  background: #fff;
+.col-4 {
+  width: calc(100% / 3 - 10px) ;
   border-radius: 8px;
-  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
-  padding: 32px 24px;
-  flex: 1 1 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-width: 220px;
-  max-width: 320px;
 }
-.service-icon {
+
+.card{
+   width: 100%;
+   height: auto;
+   text-align: center;
+}
+ .service-icon {
   background: #ffc107;
   color: #fff;
-  font-size: 2.5rem;
-  border-radius: 50%;
   width: 70px;
+  border-radius: 50%;
+  text-align: center;
+  align-content: center;
   height: 70px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 18px;
 }
-.service-title {
+
+ .service-title {
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 10px;
   color: #222;
   text-align: center;
 }
-.service-desc {
+ .service-desc {
   color: #888;
   font-size: 0.98rem;
   text-align: center;
 }
 
 .portfolio-section {
-  width: 100vw;
-  background: #f8f9fa;
-  padding: 80px 0 60px 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.portfolio-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 32px;
   width: 100%;
-  max-width: 1100px;
+  height: auto;
+  background-color: #e7e7e7;
 }
-.portfolio-cols {
-  background: #fff;
-  border-radius: 8px;
-  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
-  overflow: hidden;
-  width: 320px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.portfolio-section .main-title{
+  text-align: center;
+  padding: 30px 0;
 }
-.portfolio-item img {
+.portfolio-section .portfolio-item{
+  background-color: #fff;
+}
+.col-4 .card img {
   width: 100%;
-  height: 180px;
+  height: 300px;
   object-fit: cover;
 }
-.portfolio-caption {
-  padding: 18px 0 12px 0;
-  text-align: center;
+.portfolio-caption{
+  padding: 10px 0;
 }
 .portfolio-caption h3 {
-  font-size: 1.1rem;
-  font-weight: 700;
-  margin-bottom: 4px;
   color: #222;
 }
 .portfolio-caption p {
   color: #888;
-  font-size: 0.98rem;
-  font-style: italic;
+}
+.team-section{
+  background-color: #e7e7e7;
+}
+.team-section .title-team{
+  text-align: center;
+  padding: 70px 0 20px 0;
+}
+.team-section .title-team h2{
+  color: #222;
+}
+.team-section .title-team p{
+  margin-top: 5px;
+  color: #888;
+}
+.team-section .card-team{
+  width: 100%;
+  height: auto;
+}
+.team-section .card-team img{
+  width:200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.team-section .card-team .about-name{
+  margin: 20px 0;
+}
+.team-section .card-team .about-name p{
+  margin: 10px 0 7px 0;
+}
+.team-section .card-team .about-name i{
+  margin-left: 12px;
+  font-size: 20px;
+  color: #414141;
+}
+.team-section .des-team{
+  padding: 0 250px 100px 250px;
+  color: #888;
+}
+
+.social-media{
+  max-width: 100%;
+}
+.social-media .media-list{
+  display: flex;
+  list-style-type: none;
+  justify-content: space-between;
+  padding: 70px 10px;
+}
+.social-media .media-list a{
+  text-decoration: none;
+  font-size: 20px;
+  color: #888;
+}
+.social-media .media-list i{
+  margin-right: 5px;
+}
+.social-media .footer-list{
+  padding: 20px 10px;
+}
+.social-media .footer-list a{
+  font-size: 14px;
+}
+.social-media .footer-list i{
+  font-size: 20px;
+  color: #414141;
+}
+footer{
+  background-color: #e7e7e7;
+}
+
+@media (max-width:1024px) and (min-width:678px) {
+
+  .row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.col-4 {
+  width: calc(50% - 10px);
+  padding-inline: 10px;
+  border-radius: 8px;
+}
+.team-section .des-team{
+  padding: 60px 50px;
+  color: #888;
+}
+}
+@media (max-width:678px) {
+  .row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.col-4 {
+  width: calc(100% - 10px);
+  border-radius: 8px;
+}
+.team-section .des-team{
+  padding: 30px 20px;
+  color: #888;
+}
 }

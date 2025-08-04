@@ -1,0 +1,87 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins;
+    background-color: #eee;
+}
+
+header {
+    border-bottom: 1px solid #ddd;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .navbar-brand img {
+    width: 140px;
+}
+
+.navbar .navbar-nav {
+    display: flex;
+    list-style-type: none;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+    text-decoration: none;
+    padding: 18px 30px;
+    display: block;
+    color: #333;
+    font-weight: 500;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+
+.navbar .navbar-nav .nav-item:hover>.nav-link {
+    color: blue;
+}
+ @media (max-width:1220px) {
+    .navbar .navbar-brand img{
+        transform: translateX(20px);
+    }
+ }
+ @media (min-width:1201px) {
+    .nav-toggle{
+        display: none;
+    }
+ }
+ @media (max-width:1200px) {
+    .menu-area{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 0;
+    }
+    .navbar .navbar-nav{
+        flex-direction: column;
+        background-color: aquamarine;
+        width: calc(100% - 100px);
+        margin-left: 25px;
+        margin-top: 20px;
+        display: none;
+    }
+    .navbar .btn:checked+.navbar-nav{
+        display: block;
+    }
+    .nav-toggle{
+        padding: 8px 20px;
+        display: block;
+        border: 1px solid black;
+        border-radius: 5px;
+        position: absolute;
+        background-color: aquamarine;
+        right: 25px;
+    }
+ }

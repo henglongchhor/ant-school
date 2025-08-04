@@ -1,0 +1,40 @@
+/* :root{
+    --bg-color:oklch(94.8% 0.028 342.258);
+    --text-color:oklch(42.4% 0.199 265.638);
+    --bg-box:oklch(67.3% 0.182 276.935);
+} */
+
+[data-theme="light"] {
+  --color-bg: #ffffff;
+  --color-fg: #000000;
+  --bg-box:oklch(67.3% 0.182 276.935);
+}
+
+[data-theme="dark"] {
+  --color-bg: #000000;
+  --color-fg: #ffffff;
+  --bg-box:oklch(91.549% 0.03274 281.914);
+}
+body{
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+}
+.box{
+    width: 100px;
+    height: 100px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: var(--bg-box);
+}
+.btn{
+    margin: 50px;
+    padding: 10px 15px;
+    border: none;
+    background-color: var(--bg-btn);
+}
+[data-theme="light"] .btn{
+    --bg-btn:red;
+}
+[data-theme="dark"] .btn{
+    --bg-btn:blue;
+}

@@ -1,0 +1,34 @@
+.item1,
+.item2,
+.item3,
+.item4{
+    counter-reset: item;
+    margin-left: 20px;
+}
+.item1 li::after,
+.item2 li::after,
+.item3 li::after,
+.item4 li::after{
+    counter-increment: item;
+    content: counters(item,".") " ";
+}
+
+
+.Item1,
+.Item2,
+.Item3{
+    counter-reset: item;
+    margin-left: 20px;
+}
+.Item1 li::before,
+.Item2 li::before,
+.Item3 li::before{
+    counter-increment: item;
+    content: counters(item,".") " ";
+}
+
+.Item1 li,
+.Item2 li,
+.Item3 li{
+    list-style-type: none;
+}

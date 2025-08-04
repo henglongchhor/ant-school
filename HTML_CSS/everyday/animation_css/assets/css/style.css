@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1200px;
+    height: 500px;
+    margin: 40px auto;
+    background-color:lightcoral;
+    position: relative;
+}
+.container .box{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border-radius: 5px;
+    animation-name: change-bg;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-delay: 2s;
+    
+}
+.container .box:hover{
+    animation-play-state: paused;
+}
+@keyframes change-bg{
+    0%{
+        left: 0;
+        top: 0;
+        background-color: green;
+        transform: rotate(0deg);
+    }
+    25%{
+        background-color: yellow;
+        transform: rotate(360deg);
+        left: 1100px;
+        top: 0;
+    }
+    50%{
+        background-color: white;
+        transform: rotate(0deg);
+        left: 1100px;
+        top: 400px;
+    }
+
+    75%{
+        background-color: black;
+        transform: rotate(360deg);
+        left: 0px;
+        top: 400px;
+    }
+    100%{
+        background-color: brown;
+        transform: rotate(0deg);
+        left: 0px;
+        top: 0px;
+    }
+}
+
+
+.navber{
+    width: 100% ;
+    background-color: red;
+}

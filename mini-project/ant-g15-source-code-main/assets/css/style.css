@@ -1,0 +1,177 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+    90deg,
+    #07233b 1.67%,
+    #041d34 39.95%,
+    #04192d 58.24%,
+    #040e18 80.28%,
+    #050c16 101.48%
+  );
+  color: #707476;
+  color: var(--px-text);
+  font-family: Space Grotesk, sans-serif;
+  overflow-x: hidden;
+  height: 500px;
+}
+header {
+  background: linear-gradient(
+    90deg,
+    #07233b 1.67%,
+    #041d34 39.95%,
+    #04192d 58.24%,
+    #040e18 80.28%,
+    #050c16 101.48%
+  );
+}
+.navbar {
+  padding: 14px;
+}
+
+.navbar-brand img {
+  width: auto;
+  height: 50px;
+  object-fit: contain;
+}
+/* Navigation Links */
+.navbar .navbar-nav .nav-item .nav-link {
+  font-size: 15px;
+  color: #ffffff;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+.navbar .navbar-nav .nav-link.active {
+  color: #ffffff !important; /* example: yellow */
+  border-bottom: 2px solid #ffffff;
+}
+/* =================[Hero]=================== */
+.hero {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.hero-inner {
+  padding-top: 40px;
+  height: 100%;
+}
+
+.hero .hero-text-box {
+  width: 100%;
+  height: 100%;
+}
+.hero .hero-inner .hero-text-box h1 {
+  text-transform: uppercase;
+  font-size: 50px;
+}
+.hero .hero-inner .hero-text-box a {
+  transition: 0.4s;
+}
+.btn:hover {
+  border: 1px solid #fff;
+  background-color: #041c34;
+}
+.hero .hero-inner .hero-text-box .hero-inner-h1 {
+  color: #0788ff;
+}
+.hero .hero-inner .hero-text-box p {
+  font-size: 14px;
+}
+.hero .hero-inner .hero-text-box .hero-icon a {
+  border: 1px solid #fff;
+  padding: 10px 10px;
+  border-radius: 30px;
+  background-color: #1778f4;
+}
+.hero .hero-inner .hero-text-box .hero-icon .icon-linkin {
+  background-color: #1274b1;
+}
+
+.hero .hero-inner .hero-text-box .hero-icon i {
+  color: #fff;
+}
+
+.hero .images {
+  width: 100%;
+  height: 100%;
+}
+
+.hero .images img {
+  object-fit: cover;
+  max-width: 100%;
+  height: 100%;
+}
+.btn {
+  border-radius: 20px;
+}
+
+/* ==================[Member]===================== */
+
+.our-member {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  background-color: #042a49;
+}
+
+.our-member .member-name {
+  font-size: 30px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+
+/* About Us */
+.about-section{
+  width: 100%;
+  height: auto;
+}
+.about-section .about-banner {
+  width: 100%;
+  height: 100%;
+}
+.about-section .about-banner img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* About Us Personal */
+.about-personal{
+  width: 100%;
+  height: auto;
+}
+.about-personal .card {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+}
+
+.about-personal .card .card-img-top{
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Projects */
+.project-personal{
+  width: 100%;
+  height: auto;
+}
+.project-personal .card{
+  width: 100%; 
+  height: 100%;
+}
+.project-personal .card .card-img-top{
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+div[class*="col-"] {
+  margin-bottom: 20px;
+}
+

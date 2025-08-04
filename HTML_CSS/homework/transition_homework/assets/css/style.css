@@ -1,0 +1,59 @@
+
+body {
+    padding: 50px;
+}
+
+input {
+    width: 400px;
+    height: 35px;
+    border: 1px solid #ddd;
+    padding-left: 12px;
+    transition-duration: 2s;
+    transition-property: all;
+    transition-delay: 3s;
+}
+
+input:hover {
+    outline-color: green;
+    width: 700px;
+    height: 100px;
+    background-color: lightgreen;
+}
+
+.wrapper {
+    width: 1200px;
+    height: 400px;
+    margin: 50px auto;
+    border: 3px solid blue;
+    position: relative;
+}
+
+.wrapper .item {
+    width: 100px;
+    height: 50px;
+    /* transition-duration: 3s; */
+    /* transition-timing-function: ease; */
+    /* transition-timing-function: ease-in; */
+    /* transition-timing-function: ease-out; */
+    /* transition-timing-function: ease-in-out; */
+    /* transition-timing-function: linear; */
+    transition: 10s linear;
+    background: blue;
+    position: absolute;
+    animation: myfirst 5s infinite;
+    animation-direction: alternate;
+
+}
+
+/* .wrapper:hover .item {
+    margin-left: calc(100% - 100px);
+
+} */
+
+@keyframes myfirst {
+  0%   { left: 0px; top: 0px;}
+  25%  { left: 1100px; top: 0px;}
+  50%  { left: 1100px; top: 350px;}
+  75%  { left: 0px; top: 350px;}
+  100% { left: 0px; top: 0px;}
+}

@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* attr function */
+ul li a{
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+}
+ul li a:hover::after{
+    content: "="attr(href)"";
+    color: red;
+}
+.wrapper{
+    width: calc(150px * 4);
+    height: auto;
+    margin: 70px auto;
+    display: flex;
+}
+.wrapper div{
+    width: 150px ;
+    height: 120px;
+    margin-right: 20px;
+    border: 1px solid red;
+}
+.wrapper div::before{
+    content: attr(class);
+    width: 100%;
+    height: 100%;
+    display: block;
+    align-content: center;
+    text-align: center;
+    text-transform: capitalize;
+    bottom: 1px solid #fff;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+.red{
+    background-color: red;
+}
+.blue{
+    background-color: blue;
+}
+.green{
+    background-color: green;
+}
+
+
+/* counter */
+/* .lessons{
+    counter-reset: lesson;
+} */
+/* .lessons h3{
+    counter-increment: lesson;
+}
+.lessons h3::after{
+    content: ":"counter(lesson)"";
+} */
+
+/* or */
+/* .lessons h3::after{
+     counter-increment: lesson;
+    content: ":"counter(lesson)"";
+} 
+
+.chapter{
+    counter-reset: chapter;
+    margin-left: 20px;
+}
+.chapter h3::after{
+    counter-increment: chapter;
+    content: ":"counter(lesson)"."counter(chapter)"";
+} */
+.lessons,
+.chapter,
+.section{
+    counter-reset: lesson;
+    margin-left: 20px;
+}
+.lessons h3::after,
+.chapter h3::after,
+.section h3::after{
+    counter-increment: lesson;
+    content: counters(lesson,".") " ";
+}

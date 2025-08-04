@@ -1,206 +1,725 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous"  referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <title>Document</title>
-  </head>
-  <body>
-    <header class="profile-header">
-      <div class="profile-container">
-        <div class="profile-left">
-          <div class="profile-img">
-            <img src="assets/image/profile.png" alt="Profile Photo" />
-          </div>
-          <div class="profile-info">
-            <h2>James Lee</h2>
-            <p class="profile-title">Web Developer</p>
-            <div class="profile-social">
-              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-              <a href="#"><i class="fa-brands fa-github"></i></a>
-              <a href="#"><i class="fa-brands fa-twitter"></i></a>
-              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>James Lee - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-body: var(--bg-body-light);
+            --bg-header: var(--bg-header-light);
+            --bg-card: var(--bg-card-light);
+            --text-primary: var(--text-primary-light);
+            --text-secondary: var(--text-secondary-light);
+            --accent: var(--accent-light);
+            --accent-hover: var(--accent-hover-light);
+            --border: var(--border-light);
+            --icon: var(--icon-light);
+            --progress-bg: var(--progress-bg-light);
+            --footer-bg: var(--footer-bg-light);
+        }
+        
+        [data-theme="dark"] {
+            --bg-body-dark: #1a1a1a;
+            --bg-header-dark: #2d2d2d;
+            --bg-card-dark: #2d2d2d;
+            --text-primary-dark: #ffffff;
+            --text-secondary-dark: #bbbbbb;
+            --accent-dark: #38c172;
+            --accent-hover-dark: #6cf3a4;
+            --border-dark: #444444;
+            --icon-dark: #888888;
+            --progress-bg-dark: #444444;
+            --footer-bg-dark: #111111;
+        }
+        [data-theme="lightk"] {
+            --bg-body-light: #f5f5f5;
+            --bg-header-light: #ffffff;
+            --bg-card-light: #ffffff;
+            --text-primary-light: #333333;
+            --text-secondary-light: #666666;
+            --accent-light: #38c172;
+            --accent-hover-light: #6cf3a4;
+            --border-light: #e0e0e0;
+            --icon-light: #bbbbbb;
+            --progress-bg-light: #eaeaea;
+            --footer-bg-light: #1a1a1a;
+        }
+        
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .col-6 {
+            width: calc(50% - 10px);
+        }
+        
+        .col-8 {
+            width: calc(66.66% - 10px);
+        }
+        
+        .col-4 {
+            width: calc(33.33% - 10px);
+        }
+        
+        .col-3 {
+            width: calc(25% - 10px);
+        }
+        
+        .col-9 {
+            width: calc(75% - 10px);
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--bg-header);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-size: 40px;
+        }
+        
+        .profile-name h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        
+        .profile-name span {
+            color: var(--text-secondary);
+            font-size: 18px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .profile-name ul {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+        }
+        
+        .profile-name ul li a i {
+            font-size: 22px;
+            color: var(--icon);
+        }
+        
+        .profile-name ul li:hover i {
+            color: var(--accent);
+        }
+        
+        .profile-header-right {
+            text-align: right;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-light-dark-mode {
+            background-color: #e0e0e0;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+        
+        .btn-light-dark-mode:hover {
+            background-color: #d0d0d0;
+        }
+        
+        .btn-contact {
+            background-color: var(--accent);
+            color: white;
+        }
+        
+        .btn-contact:hover {
+            background-color: var(--accent-hover);
+        }
+        
+        /* Main Content Styles */
+        .profile-detail-area {
+            padding: 40px 0;
+        }
+        
+        .card {
+            background-color: var(--bg-card);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+        }
+        
+        .card h2, .card h3 {
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+        
+        .card p {
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+        }
+        
+        .project-info img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .project-info .btn-blue {
+            background-color: #3490dc;
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .project-info .btn-blue:hover {
+            background-color: #61b5fb;
+        }
+        
+        .project-list article {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+        }
+        
+        .project-list img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        
+        .project-content h2 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+        }
+        
+        .project-content p {
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+        
+        .project-content a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        
+        .project-content a:hover {
+            text-decoration: underline;
+        }
+        
+        .address .card-body ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .address .card-body li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+        
+        .address .card-body li i {
+            color: var(--icon);
+        }
+        
+        .address .card-body li .active {
+            color: var(--accent);
+        }
+        
+        .skill .skill-progress {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .skill-progress li {
+            margin-bottom: 20px;
+        }
+        
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .skill-name h4 {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .skill-name span {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .skill-bar {
+            background: var(--progress-bg);
+            height: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .skill-value {
+            height: 100%;
+            border-radius: 5px;
+            background-color: var(--accent);
+        }
+        
+        .skill-value1 { width: 90%; }
+        .skill-value2 { width: 87%; }
+        .skill-value3 { width: 84%; }
+        .skill-value4 { width: 80%; }
+        
+        .skill a {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        
+        .skill a:hover {
+            text-decoration: underline;
+        }
+        
+        .testimonials-card i {
+            color: var(--accent);
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+        
+        .testimonials-card p {
+            font-style: italic;
+            margin: 15px 0;
+        }
+        
+        .testimonials-card a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        
+        .testimonials-card a:hover {
+            text-decoration: underline;
+        }
+        
+        .education-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .education-card li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .education-card i {
+            color: var(--accent);
+            margin-top: 5px;
+        }
+        
+        .education-card p {
+            margin: 0;
+        }
+        
+        .education-card span {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        
+        .languages-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .languages-card li {
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .languages-card p {
+            margin: 0;
+        }
+        
+        .stars {
+            color: var(--accent);
+        }
+        
+        /* Footer Styles */
+        footer {
+            padding: 20px 0;
+            background-color: var(--footer-bg);
+            color: white;
+            text-align: center;
+        }
+        
+        footer p {
+            color: white;
+            margin: 0;
+        }
+        
+        footer span {
+            color: #bbbbbb;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .col-6, .col-8, .col-4 {
+                width: 100%;
+            }
+            
+            .profile-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .profile-name ul {
+                justify-content: center;
+            }
+            
+            .profile-header-right {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <div class="profile-header">
+                        <div class="profile-img">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="profile-name">
+                            <h1>James Lee</h1>
+                            <span>Web Developer</span>
+                            <ul>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#"><i class="fab fa-github"></i></a></li>
+                                <li><a href="#"><i class="fab fa-dribbble"></i></a></li>
+                                <li><a href="#"><i class="fab fa-stack-overflow"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="profile-header-right">
+                        <button type="button" class="btn btn-light-dark-mode" data-theme-toggle>
+                            <i class="fas fa-moon"></i>
+                            <span>Dark Mode</span>
+                        </button>
+                        <button type="button" class="btn btn-contact">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Contact Me</span>
+                        </button>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-        <div class="profile-right">
-          <div class="dark-mode-toggle">Dark Mode</div>
-          <a href="#" class="contact-btn"><i class="fa-solid fa-envelope"></i> Contact Me</a>
-        </div>
-      </div>
     </header>
 
-    <main class="main-content">
-      <div class="row">
-        <div class="col-8">
-          <section class="card about-card">
-            <h3>About Me</h3>
-            <p>
-              Write a brief intro about yourself. It's a good idea to include
-              your personal interests and hobbies as well. Lorem ipsum dolor sit
-              amet, consectetur adipiscing elit. Aenean commodo ligula eget
-              dolor. Aenean massa.
-            </p>
-          </section>
-          <section class="card projects-card">
-            <h3>Latest Projects</h3>
-            <div class="featured-project">
-              <img src="assets/image/project-featured.jpg" alt="Featured Project"/>
-              <div class="featured-info">
-                <h4>
-                  Launch - The perfect Bootstrap template for SaaS products
-                </h4>
-                <p>
-                  You can promote your main project here. Suspendisse in tellus
-                  dolor. Vivamus a tortor eu turpis pharetra consequat quis non
-                  metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris
-                  dui tincidunt enim, eget iaculis ante dolor non turpis.
-                </p>
-                <a href="#" class="btn-primary">Back My Project</a>
-              </div>
-              <span class="badge-new">NEW</span>
-            </div>
-            <div class="project-list">
-              <div class="project-item">
-                <img src="assets/image/project-1.png" alt="" />
-                <div>
-                  <h4>CoderPro - Bootstrap Startup Template For Software Projects</h4>
-                  <p>
-                    You can put one of your secondary projects here. Suspendisse
-                    in tellus dolor. Vivamus a tortor eu turpis pharetra
-                    consequat quis non metus. Aliquam aliquam, orci eu suscipit
-                    pellentesque, mauris dui tincidunt enim, eget iaculis ante
-                    dolor non turpis.
-                  </p>
-                  <a href="#">Find out more</a>
+    <main>
+        <section class="profile-detail-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-8">
+                        <div class="card about-me">
+                            <h2>About Me</h2>
+                            <p>Write a brief intro about yourself. It’s a good idea to include your personal interests and hobbies as well. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec. Commodo ligula eget dolor. Aenean massa.</p>
+                        </div>
+                        <div class="card">
+                            <h2>Latest Projects</h2>
+                            <div class="project-info">
+                                <img src="https://via.placeholder.com/800x400/38c172/ffffff?text=Project+Featured" alt="Featured Project">
+                                <h3>Launch - The perfect Bootstrap template for SaaS products</h3>
+                                <p>You can promote your main project here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget laculis ante dolor non turpis. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+                                <div style="text-align: center;">
+                                    <a href="#" class="btn-blue">Back My Project</a>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="project-list">
+                                <article>
+                                    <div class="row">
+                                        <div class="col-3">
+                                            <img src="../practise1/assets/image/project-3.png" alt="CoderPro">
+                                        </div>
+                                        <div class="col-9">
+                                            <div class="project-content">
+                                                <h2>CoderPro - Bootstrap Startup Template For Software Projects</h2>
+                                                <p>You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget laculis ante dolor non turpis.</p>
+                                                <a href="#">Find out more</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                                <article>
+                                    <div class="row">
+                                        <div class="col-3">
+                                            <img src="../practise1/assets/image/project-2.png" alt="DevCard">
+                                        </div>
+                                        <div class="col-9">
+                                            <div class="project-content">
+                                                <h2>DevCard - Bootstrap Portfolio Template for Developers</h2>
+                                                <p>You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget laculis ante dolor non turpis.</p>
+                                                <a href="#">Find out more</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                                <article>
+                                    <div class="row">
+                                        <div class="col-3">
+                                            <img src="../practise1/assets/image/project-1.png" alt="Instance">
+                                        </div>
+                                        <div class="col-9">
+                                            <div class="project-content">
+                                                <h2>Instance - Bootstrap Template for Full Stack Developers</h2>
+                                                <p>You can put one of your secondary projects here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget laculis ante dolor non turpis.</p>
+                                                <a href="#">Find out more</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-4">
+                        <div class="card address">
+                            <div class="card-body">
+                                <ul>
+                                    <li>
+                                        <i class="fas fa-map-marker-alt"></i> 
+                                        <span>San Francisco, US</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-envelope"></i> 
+                                        <span class="active">jameslee@website.com</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-link"></i>
+                                        <span class="active">https://www.website.com</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="card skill">
+                            <div class="card-body">
+                                <h2>Skills</h2>
+                                <p>Intro about your skills goes here. Keep the list lean and only show your primary skillset. You can always provide a link to your LinkedIn or Github profile so people can get more info there.</p>
+                                <ul class="skill-progress">
+                                    <li>
+                                        <div class="skill-name">
+                                            <h4>Python & Django</h4>
+                                            <span>Expert</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-value skill-value1"></div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="skill-name">
+                                            <h4>Javascript & jQuery</h4>
+                                            <span>Expert</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-value skill-value2"></div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="skill-name">
+                                            <h4>HTML5, CSS3, SASS & LESS</h4>
+                                            <span>Expert</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-value skill-value3"></div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="skill-name">
+                                            <h4>Ruby on Rails</h4>
+                                            <span>Pro</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-value skill-value4"></div>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <a href="#">More on GitHub</a>
+                            </div>
+                        </div>
+                        
+                        <div class="card testimonials-card">
+                            <h2>Testimonials</h2>
+                            <p>
+                                <i class="fas fa-quote-left"></i> 
+                                <span>James is an excellent software engineer and he is passionate about what he does. You can totally count on him to deliver your projects!</span>
+                            </p> 
+                            <p>Tim Adams</p>
+                            <p>Curabitur commodo</p>
+                            <a href="#">More on LinkedIn</a>
+                        </div>
+                        
+                        <div class="card education-card">
+                            <h2>Education</h2>
+                            <ul>
+                                <li>
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <div>
+                                        <p>MSc Computer Science</p>
+                                        <span>University College London (2018-2019)</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <div>
+                                        <p>BSc Computer Science</p>
+                                        <span>University of Bristol (2014-2018)</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card languages-card">
+                            <h2>Languages</h2>
+                            <ul>
+                                <li>
+                                    <p>English</p>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <span>Native Speaker</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>Spanish</p>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <span>Professional Proficiency</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-              </div>
-              <div class="project-item">
-                <img src="assets/image/project-1.png" alt="" />
-                <div>
-                  <h4>
-                    DevCard - Bootstrap Portfolio Template for Software
-                    Developers
-                  </h4>
-                  <p>
-                    You can put one of your secondary projects here. Suspendisse
-                    in tellus dolor. Vivamus a tortor eu turpis pharetra
-                    consequat quis non metus. Aliquam aliquam, orci eu suscipit
-                    pellentesque, mauris dui tincidunt enim, eget iaculis ante
-                    dolor non turpis.
-                  </p>
-                  <a href="#">Find out more</a>
-                </div>
-              </div>
-              <div class="project-item">
-                <img src="assets/image/project-1.png" alt="" />
-                <div>
-                  <h4>
-                    Instance - Bootstrap Portfolio Template for Aspiring Full
-                    Stack Developers
-                  </h4>
-                  <p>
-                    You can put one of your secondary projects here. Suspendisse
-                    in tellus dolor. Vivamus a tortor eu turpis pharetra
-                    consequat quis non metus. Aliquam aliquam, orci eu suscipit
-                    pellentesque, mauris dui tincidunt enim, eget iaculis ante
-                    dolor non turpis.
-                  </p>
-                  <a href="#">Find out more</a>
-                </div>
-              </div>
             </div>
-          </section>
-        </div>
-        <div class="col-4">
-          <section class="card contact-card">
-            <ul>
-              <li>
-                <i class="fa-solid fa-location-dot"></i> San Francisco, US
-              </li>
-              <li><i class="fa-solid fa-envelope"></i> jameslee@website.com</li>
-              <li>
-                <i class="fa-solid fa-link"></i>
-                <a href="#">https://www.website.com</a>
-              </li>
-            </ul>
-          </section>
-          <section class="card skills-card">
-            <h3>Skills</h3>
-            <p>
-              Intro about your skills goes here. Keep the list lean and only
-              show your primary skillset.
-            </p>
-            <div class="skill">
-              <span>Python & Django</span>
-              <div class="progress-bar">
-                <div class="progress" style="width: 90%"></div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Javascript & jQuery</span>
-              <div class="progress-bar">
-                <div class="progress" style="width: 80%"></div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>HTML5, CSS3, SASS & LESS</span>
-              <div class="progress-bar">
-                <div class="progress" style="width: 85%"></div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Ruby on Rails</span>
-              <div class="progress-bar">
-                <div class="progress" style="width: 60%"></div>
-              </div>
-            </div>
-            <a href="#">More on GitHub</a>
-          </section>
-          <section class="card testimonials-card">
-            <h3>Testimonials</h3>
-            <blockquote>
-              <p>
-                <i class="fa-solid fa-quote-left"></i> James is an excellent
-                software engineer and he is passionate about what he does. You
-                can totally count on him to deliver your projects!
-              </p>
-              <footer>Tim Adams <span>Curabitur commodo</span></footer>
-            </blockquote>
-            <a href="#">More on LinkedIn</a>
-          </section>
-          <section class="card education-card">
-            <h3>Education</h3>
-            <ul>
-              <li>
-                MSc Computer Science<br /><span
-                  >University College London (2018-2019)</span
-                >
-              </li>
-              <li>
-                BSc Computer Science<br /><span
-                  >University of Bristol (2014-2018)</span
-                >
-              </li>
-            </ul>
-          </section>
-          <section class="card languages-card">
-            <h3>Languages</h3>
-            <ul>
-              <li>
-                English: <span class="stars">★★★★★</span>
-                <span>Native Speaker</span>
-              </li>
-              <li>
-                Spanish: <span class="stars">★★★★☆</span>
-                <span>Professional Proficiency</span>
-              </li>
-            </ul>
-          </section>
-        </div>
-      </div>
+        </section>
     </main>
-  </body>
+
+    <footer>
+        <div class="container">
+            <p>Designed with <i class="fas fa-heart" style="color: #e25555;"></i> by Xiaoying Riley for developers</p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const themeToggle = document.querySelector('[data-theme-toggle]');
+            const themeIcon = themeToggle.querySelector('i');
+            
+            // Check for saved theme preference
+            const savedTheme = localStorage.getItem('theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            
+            // Set initial theme
+            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                themeToggle.querySelector('span').textContent = 'Light Mode';
+            }
+            
+            // Toggle theme on button click
+            themeToggle.addEventListener('click', function() {
+                const currentTheme = document.documentElement.getAttribute('data-theme');
+                
+                if (currentTheme === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                    localStorage.setItem('theme', 'light');
+                    themeIcon.classList.remove('fa-sun');
+                    themeIcon.classList.add('fa-moon');
+                    themeToggle.querySelector('span').textContent = 'Dark Mode';
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                    localStorage.setItem('theme', 'dark');
+                    themeIcon.classList.remove('fa-moon');
+                    themeIcon.classList.add('fa-sun');
+                    themeToggle.querySelector('span').textContent = 'Light Mode';
+                }
+            });
+        });
+    </script>
+</body>
 </html>

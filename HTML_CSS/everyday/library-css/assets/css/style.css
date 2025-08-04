@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.hero-banner{
+    width: 100%;
+    padding: 50px 0;
+    background-color: lightcoral;
+}
+.container{
+    width: 1200px;
+    margin: auto;
+}
+.swiper {
+      width: 100%;
+      height: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+ }
+
+.swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center; 
+}
+
+.swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+}
+
+.navbar{
+    width: 100%;
+    height: 70px;
+    background-color: rgb(172, 255, 255);
+}
+.navbar .container{
+    width: 1200px;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar .container h1{
+    color: #ff7171;
+}
+
+
+.blogs{
+    width: 100%;
+    padding: 30px 0;
+    background-color: rgb(122, 255, 133);
+    margin-top: 100px;
+}
+.blogs .container{
+    width: 1200px;
+    margin: auto;
+    background-color: lightpink;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -20px;
+    margin-right: -20px;
+}
+.container .col-4{
+    width: calc(100% / 3);
+    padding: 20px;
+}
+.card{
+    width: 100%;
+    height: 400px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+    
