@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/bootstrap.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Ecommers Website</title>
+  </head>
+  <body>
+    <!--start header  -->
+    <header>
+        <!-- top navbar -->
+        <div class="top-navbar d-flex bg-body-tertiary">
+            <div class=" container-xl ">
+                <div class="row  ">
+                    <div class="col-4 py-2 d-none d-lg-block">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span class="ms-2 top-navbar-txt">Need help? Call us: +1 (234) 567-890</span>
+                    </div>
+                    <div class="col-12 col-lg-4 py-2">
+                        <div class="swiper mySwiper ">
+                            <div class="swiper-wrapper">
+                                <p class="swiper-slide ">💰30 days money back guarantee.</p>
+                                <p class="swiper-slide ">🚗Free delivery on your first order</p>
+                                <p class="swiper-slide ">🎁20% of on your first order</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4 d-none d-lg-block py-2">
+                        <ul class="navbar-top align-items-center text-decoration-none justify-content-end borde mb-0 "
+                            type="none">
+                            <li class="nav-item-top">
+                                <a href="#"
+                                    class="dropdown dropdown-toggle  text-decoration-none text-black top-navbar-txt"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-translate me-2"></i>EN
+                                    <ul class="dropdown-menu">
+                                        <li class="dropdown-item"> <i class="bi bi-check2 me-2 text-success"></i>
+                                            <span>English</span>
+                                        </li>
+                                        <li class="dropdown-item">Khmer</li>
+                                        <li class="dropdown-item">Spain</li>
+                                    </ul>
+                                </a>
+                            </li>
+                            <li class="nav-item-top">
+                                <a href="#"
+                                    class="dropdown dropdown-toggle  text-decoration-none text-black top-navbar-txt"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-currency-dollar me-2"></i>USD
+                                    <ul class="dropdown-menu">
+                                        <li class="dropdown-item"><i class="bi bi-check2 me-2 text-success"></i>
+                                            <span>USD</span>
+                                        </li>
+                                        <li class="dropdown-item">ERU</li>
+                                        <li class="dropdown-item">GBD</li>
+                                    </ul>
+                                </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- navbar main -->
+        <div class="navbar-main bg-white border-bottom ">
+            <div class=" container-xl h-100">
+                <div class="inner-navbar-main py-3  d-flex justify-content-between w-100  ">
+                    <a class="navbar-brand align-content-center fs-3 fw-bold" href="#">NiceShop</a>
+
+
+                    <div class=" d-none d-xl-flex">
+                        <form class="d-flex form-design  " role="search">
+                            <input class=" me-2" type="search" placeholder="search for product" aria-label="Search">
+                            <button class="btn btn-black" type="button"><i class="bi bi-search"></i></button>
+                        </form>
+
+                    </div>
+
+                    <ul class="navbar-nav-main-icon d-flex " type="none">
+                        <li class="nav-item-main d-block d-xl-none ">
+                            <a data-bs-toggle="collapse" href="#collapseSearch" role="button" aria-expanded="false"
+                                aria-controls="collapseSearch">
+                                <i class="fa-brands fa-dropbox"></i>
+                            </a>
+                        </li>
+                        <!-- drop down account -->
+                        <li class="nav-item-main " data-bs-toggle="dropdown">
+                            <a href="#">
+                                <i class="fa-brands fa-dropbox"></i>
+                            </a>
+                            <div class="dropdown-menu ">
+                                <div class="dropdown-header dropdown-item">
+                                    <h5>Welcome to fashionStore</h5>
+                                    <span>access acount & management order</span>
+                                </div>
+                                <hr>
+                                <ul class="ps-0">
+                                    <li class="dropdown-item">
+                                        <a href="#" class="dropdown-link"><i
+                                                class="bi bi-person-circle fs-5 me-2 text-secondary"></i><span>My
+                                                Profile</span></a>
+                                    </li>
+                                    <li class="dropdown-item">
+                                        <a href="#" class="dropdown-link"><i
+                                                class="bi bi-bag-check fs-5 me-2 text-secondary"></i><span>My
+                                                Order</span></a>
+                                    </li>
+                                    <li class="dropdown-item">
+                                        <a href="#" class="dropdown-link"><i
+                                                class="bi bi-heart fs-5 me-2 text-secondary"></i><span>My
+                                                Wishlist</span></a>
+                                    </li>
+                                    <li class="dropdown-item">
+                                        <a href="#" class="dropdown-link"><i
+                                                class="bi bi-gear fs-5 me-2 text-secondary"></i><span>My
+                                                Setting</span></a>
+                                    </li>
+                                </ul>
+                                <hr>
+                                <div class="dropdown-footer">
+                                    <a href="#" class="btn btn-dark text-white fs-5 w-75 rounded-5 d-block mx-auto">Sign
+                                        In</a>
+                                    <a href="#"
+                                        class="btn btn-outline-dark fs-5 w-75 rounded-5 d-block mx-auto mt-2">Register</a>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="nav-item-main d-none d-md-block ">
+                            <a href="#">
+                                <i class="fa-regular fa-file"></i>
+                                <span class="numCategory">0</span>
+                            </a>
+                        </li>
+                        <li class="nav-item-main ">
+                            <!-- cart toggle -->
+                            <a href="#" class=" d-block d-sm-block " data-bs-toggle="offcanvas"
+                                data-bs-target="#offcanvasCart" aria-controls="offcanvasCart">
+                               <i class="fa-regular fa-user"></i>
+                                <span class="numCategory cart">0</span>
+                            </a>
+                        </li>
+                        <!-- navbar toggle -->
+                        <a href="#" class=" d-block d-xl-none " data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"><i class="bi bi-list"></i>
+                        </a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- collapse searching -->
+        <div class=" mt-2 d-block d-xl-none ">
+            <div class="collapse bg-body-secondary  " id="collapseSearch">
+                <form class=" form-design w-50 border mx-auto  " role="search">
+                    <input type="search" placeholder="search for product" aria-label="Search">
+                    <button class="btn btn-dark " type="button"><i class="bi bi-search"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <!-- offcanvas carts -->
+
+        <div class="offcanvas   offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasCart"
+            aria-labelledby="offcanvasWithBothOptionsLabel">
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Your Cart</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <p>your cart is empty now.</p>
+            </div>
+        </div>
+
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg d-none d-xl-block navbar-dark bg-dark ">
+            <div class=" container-xl">
+                <div class="row w-100">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item"><a class="nav-link active me-3" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link me-3" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link me-3" href="#">Category</a></li>
+                        <li class="nav-item"><a class="nav-link me-3" href="#">Product Details</a></li>
+                        <li class="nav-item"><a class="nav-link me-3" href="#">Cart</a></li>
+                        <li class="nav-item"><a class="nav-link me-3" href="#">Checkout</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link text-white "><span>Dropdown</span> <i
+                                    class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu-nav ps-0" id="dropdownNavbar">
+                                <li class="dropdown-item"><a class="dropdown-link" href="#">Dropdown 1</a></li>
+                                <li class="dropdown-item dropdown2">
+                                    <a class="dropdown-link" href="#">
+                                        <span class="me-3">Deep Dropdown</span>
+                                        <i class="bi bi-chevron-down"></i>
+                                    </a>
+                                    <ul class="dropdown-menu-nav2 ps-0" type="none">
+                                        <li><a class="dropdown-link" href="#">Deep Dropdown 1</a></li>
+                                        <li><a class="dropdown-link" href="#">Deep Dropdown 2</a></li>
+                                        <li><a class="dropdown-link" href="#">Deep Dropdown 4</a></li>
+                                        <li><a class="dropdown-link" href="#">Deep Dropdown 5</a></li>
+                                        <li><a class="dropdown-link" href="#">Deep Dropdown 6</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown-item"><a class="dropdown-link" href="#">Dropdown 2</a></li>
+                                <li class="dropdown-item"><a class="dropdown-link" href="#">Dropdown 3</a></li>
+                                <li class="dropdown-item"><a class="dropdown-link" href="#">Dropdown 4</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a href="#" class="nav-link ">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+
+        <!-- offcanvas navbar -->
+        <div class="offcanvas offcanvas-start text-bg-dark" data-bs-scroll="true" tabindex="-1" id="offcanvasNavbar"
+            aria-labelledby="offcanvasWithBothOptionsLabel">
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="navbar-nav ">
+                    <li class="nav-item"><a class="nav-link" href="#" class="active">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Category</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Product Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Checkout</a></li>
+                    <li class="nav-item " data-bs-toggle="collapse" href="#MenuDropdown" role="button"
+                        aria-expanded="false">
+                        <a href="#" class="nav-link d-flex"><span class="me-auto">Dropdown</span> <i
+                                class="bi bi-chevron-down rounded-5 py-1 px-2 text-dark bg-secondary-subtle"></i></a>
+                        <ul class="ps-2 collapse" type="none" id="MenuDropdown">
+                            <li><a class="nav-link" href="#">Dropdown 1</a></li>
+                            <li data-bs-toggle="collapse" data-bs-target="#MenuDeepDropdown" role="button"
+                                aria-expanded="false">
+                                <a class="nav-link d-flex" href="#">
+                                    <span class="me-auto">Deep Dropdown</span>
+                                    <i class="bi bi-chevron-down rounded-5 py-1 px-2 text-dark bg-secondary-subtle"></i>
+                                </a>
+                                <ul class="ps-2 collapse" id="MenuDeepDropdown" type="none">
+                                    <li><a class="nav-link" href="#">Deep Dropdown 1</a></li>
+                                    <li><a class="nav-link" href="#">Deep Dropdown 2</a></li>
+                                    <li><a class="nav-link" href="#">Deep Dropdown 3</a></li>
+                                    <li><a class="nav-link" href="#">Deep Dropdown 4</a></li>
+                                    <li><a class="nav-link" href="#">Deep Dropdown 5</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="nav-link" href="#">Dropdown 2</a></li>
+                            <li><a class="nav-link" href="#">Dropdown 3</a></li>
+                            <li><a class="nav-link" href="#">Dropdown 4</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+
+  <!-- end header -->
+
+<!-- start main -->
+ <main>
+  <!-- hero-section -->
+   <section class="hero">
+     <div class="container">
+        <div class="row d-flex align-items-center justify-content-center">
+          <div class="col-sm-12 col-md-8 col-lg-6 col-xl-6">
+            <h1>Welcome to Our Website</h1>
+            <p class="py-xl-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci at numquam esse hic dolores cupiditate nobis. Suscipit illum doloribus nihil consequatur temporibus odio, nobis ad!</p>
+            <div class="btn py-5">
+              <a href="#" class="btn btn-primary">Get Started</a>
+              <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="feature-item d-flex">
+              <p> <span><i class="fa-regular fa-circle-user"></i></span>Lorem, ipsum dolor</p>
+              <p class="px-5"><i class="fa-regular fa-circle-user"></i></span>Lorem, ipsum dolor</p>
+              <p> <span><i class="fa-regular fa-circle-user"></i></span>Lorem, ipsum dolor</p>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-8 col-lg-6 col-xl-6 d-flex flex-column align-items-center">
+            <div class="image-info-hero">
+            <div class="image-hero ">
+              <img src="assets/image/product-2.webp" alt="">
+            </div>
+            <div class="product-info">
+              <h4>Product Title</h4>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, quidem.</p>
+            </div>
+            <div class="floating-icon cart aos-init aos-animate">
+              <i class="fa-regular fa-truck"></i>
+            </div>
+            </div>
+            
+          </div>
+        </div>
+     </div>
+     <!-- end-hero-section -->
+   </section>
+
+
+   <!-- promot-card -->
+  <section>
+    <div class="pro-card p-xl-5">
+      <div class="container">
+       <div class="row d-flex align-items-center justify-content-center">
+        <div class="col-sm-12 col-md-12 col-xl-6">
+           <div class="pro-card-right hero-hover">
+              <div class="card-info d-flex flex-column justify-content-center align-items-center">
+                <h4>Lorem ipsum dolor sit</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, molestiae eos. Porro distinctio labore esse sed nisi, mollitia aliquam ipsam voluptatibus cumque at incidunt delectus!</p>
+                <a href="#" class="btn btn-primary">Get Started</a>
+              </div>
+              <div class="card-image">
+                <img class="image-hover" src="assets/image/product-f-4.webp" alt="">
+              </div>
+           </div>
+        </div>
+        <div class="col-sm-12 col-md-12 col-xl-6">
+          <div class="row gy-4 d-flex align-items-center justify-content-center">
+            <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6">
+              <div class="pro-card-left pro-card-left1 hero-hover">
+                <div class="cate-content">
+                  <h5>Lorem, ipsum</h5>
+                  <p>Lorem ipsum dolor sit amet</p>
+                </div>
+                <div class="cate-image">
+                  <img class="image-hover" src="assets/image/product-m-5.webp" alt="">
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6 hero-hover">
+              <div class="pro-card-left pro-card-left2">
+                <div class="cate-content">
+                  <h5>Lorem, ipsum</h5>
+                  <p>Lorem ipsum dolor sit amet</p>
+                </div>
+                <div class="cate-image">
+                  <img class="image-hover" src="assets/image/product-3.webp" alt="">
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6 hero-hover">
+              <div class="pro-card-left  pro-card-left3">
+                <div class="cate-content">
+                  <h5>Lorem, ipsum</h5>
+                  <p>Lorem ipsum dolor sit amet</p>
+                </div>
+                <div class="cate-image">
+                  <img class="image-hover" src="assets/image/product-8.webp" alt="">
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6 hero-hover">
+              <div class="pro-card-left pro-card-left4">
+                <div class="cate-content">
+                  <h5>Lorem, ipsum</h5>
+                  <p>Lorem ipsum dolor sit amet</p>
+                </div>
+                <div class="cate-image">
+                  <img class="image-hover" src="assets/image/product-12.webp" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+  <!-- end pro -->
+
+
+  <!-- start saller -->
+  <section>
+    <div class="saller-section py-xl-5">
+    <div class="container text-center pb-xl-5">
+      <h2>Lorem, ipsum dolor</h2>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis, dolores!</p>
+    </div>
+    <div class="container">
+      <div class="row gy-4 d-flex align-items-center justify-content-center">
+        <div class="col-10 col-md-6 col-xl-3">
+          <div class="card border-0">
+            <img class="bg-light py-2" src="assets/image/product-4.webp" alt="">
+            <div class="product-actions">
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="cart-btn">Select</button>
+            </div>
+            <div class="card-body">
+               <div class="title">
+                <h4>Lorem, ipsum dolor</h4>
+                <p>Lorem ipsum dolor sit</p>
+               </div>
+               <div class="saller-icon">
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+               </div>
+               <p class="price fw-bold py-2 fs-4">180 $</p>
+               <div class="color-swatches">
+                 <span class="swatch active" style="background-color: #f59e0b;" ></span>
+                 <span class="swatch" style="background-color: #0bf526;"></span>
+                 <span class="swatch" style="background-color: #130bf5;"></span>
+                 <span class="swatch" style="background-color: #f50b7c;"></span>
+               </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-10 col-md-6 col-xl-3">
+          <div class="card border-0">
+            <img class="bg-light py-2" src="assets/image/product-3.webp" alt="">
+            <div class="product-actions">
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="cart-btn">Select</button>
+            </div>
+            <div class="card-body">
+               <div class="title">
+                <h4>Lorem, ipsum dolor</h4>
+                <p>Lorem ipsum dolor sit</p>
+               </div>
+               <div class="saller-icon">
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+               </div>
+               <p class="price fw-bold py-2 fs-4">180 $</p>
+               <div class="color-swatches">
+                 <span class="swatch active" style="background-color: #f59e0b;" ></span>
+                 <span class="swatch" style="background-color: #0bf526;"></span>
+                 <span class="swatch" style="background-color: #130bf5;"></span>
+                 <span class="swatch" style="background-color: #f50b7c;"></span>
+               </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-10 col-md-6 col-xl-3">
+          <div class="card border-0">
+            <img class="bg-light py-2" src="assets/image/product-8.webp" alt="">
+            <div class="product-actions">
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="cart-btn">Select</button>
+            </div>
+            <div class="card-body">
+               <div class="title">
+                <h4>Lorem, ipsum dolor</h4>
+                <p>Lorem ipsum dolor sit</p>
+               </div>
+               <div class="saller-icon">
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+               </div>
+               <p class="price fw-bold py-2 fs-4">180 $</p>
+               <div class="color-swatches">
+                 <span class="swatch active" style="background-color: #f59e0b;" ></span>
+                 <span class="swatch" style="background-color: #0bf526;"></span>
+                 <span class="swatch" style="background-color: #130bf5;"></span>
+                 <span class="swatch" style="background-color: #f50b7c;"></span>
+               </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-10 col-md-6 col-xl-3">
+          <div class="card border-0">
+            <img class="bg-light py-2" src="assets/image/product-4.webp" alt="">
+            <div class="product-actions">
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="action-btn wishlist-btn">
+                <i class="fa-brands fa-codepen"></i>
+              </button>
+              <button class="cart-btn">Select</button>
+            </div>
+            <div class="card-body">
+               <div class="title">
+                <h4>Lorem, ipsum dolor</h4>
+                <p>Lorem ipsum dolor sit</p>
+               </div>
+               <div class="saller-icon">
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+                <span><i class="fa-regular fa-star"></i></span>
+               </div>
+               <p class="price fw-bold py-2 fs-4">180 $</p>
+               <div class="color-swatches">
+                 <span class="swatch active" style="background-color: #f59e0b;" ></span>
+                 <span class="swatch" style="background-color: #0bf526;"></span>
+                 <span class="swatch" style="background-color: #130bf5;"></span>
+                 <span class="swatch" style="background-color: #f50b7c;"></span>
+               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    
+
+  </section>
+  <!-- end saller -->
+ </main>
+
+
+ <!-- footer -->
+<footer style="background-color:black">
+  <div class="container">
+    <div class="row d-flex align-items-center justify-content-center">
+      <div class="col-6">
+        <div class="copy">
+          <p class="pt-xl-2">Lorem ipsum dolor sit</p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="footer-left" >
+          <ul class="nav  d-flex justify-content-end" >
+            <li class="nav-item">
+              <a class="nav-link active"  href="">lorem</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="">lorem</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="">lorem</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+ <!-- end footer -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script type="application/json" class="swiper-config"> </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+         <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      loop:true,
+      speed:2000,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+     AOS.init();
+  </script>
+  </body>
+</html>

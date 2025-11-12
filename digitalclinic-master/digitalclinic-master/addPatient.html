@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Dashboard</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body class="overflow-hidden">
+
+    <main>
+        <!-- Side Bar -->
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-md-3 sidebar">
+                    <aside class="shadow">
+                        <div class="logo">
+                            <a href="#">គ្លីនិកឌីជីថល</a>
+                        </div>
+                        <div class="profile">
+                            <div class="profile-image">
+                                <img src="assets/img/10f2d3d57ca203fbfa0a88ab60bf0ef2.jpg" alt="">
+                            </div>
+                            <div class="profile-body">
+                                <h4 class="profile-name">លោក វេជ្ជបណ្ឌិតល័ងឆ័រ</h4>
+                                <span class="role">Admin</span>
+                            </div>
+                        </div>
+                        <ul class="sidebar-list">
+                            <li class="sidebar-item">
+                                <a class="sidebar-link active" data-bs-toggle="collapse" href="#dashboard" role="button"
+                                    aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-regular fa-circle-user"></i>
+                                    <div class="sidebar-text">
+                                        <span>ផ្ទាំងគ្រប់គ្រង</span>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </div>
+                                </a>
+                                <ul class="collapse collapse-list" id="dashboard">
+                                    <li>
+                                        <a href="#" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            អ្នកជំងឺ
+                                            <span></span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" data-bs-toggle="collapse" href="#doctor" role="button"
+                                    aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-stethoscope"></i>
+                                    <div class="sidebar-text">
+                                        <span>វេជ្ជបណ្ឌិត</span>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </div>
+                                </a>
+                                <ul class="collapse collapse-list" id="doctor">
+                                    <li>
+                                        <a href="#" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            <span>បញ្ជីវេជ្ជបណ្ឌិត</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            <span>បន្ថែមវេជ្ជបណ្ឌិត</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" data-bs-toggle="collapse" href="#patient" role="button"
+                                    aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-hospital-user"></i>
+                                    <div class="sidebar-text">
+                                        <span>អ្នកជំងឺ</span>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </div>
+                                </a>
+                                <ul class="collapse collapse-list" id="patient">
+                                    <li>
+                                        <a href="patientList.html" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            <span>បញ្ជីអ្នកជំងឺ</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            <span>បន្ថែមអ្នកជំងឺ</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="sidebar-item">
+                                <a class="sidebar-link" data-bs-toggle="collapse" href="#appointment" role="button"
+                                    aria-expanded="false" aria-controls="collapseExample">
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    <div class="sidebar-text">
+                                        <span>ការណាត់ជួប</span>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </div>
+                                </a>
+                                <ul class="collapse collapse-list" id="appointment">
+                                    <li>
+                                        <a href="#" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            <span>បញ្ជីការណាត់ជួប</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="d-flex gap-3 align-items-center">
+                                            <i class="fa-solid fa-stethoscope"></i>
+                                            <span>កក់ការណាត់ជួប</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </aside>
+                </div>
+                <div class="col-md-9">
+                    <div class="content">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="topbar shadow">
+                                    <div class="row">
+                                        <div class="col-1">
+                                            <button class="btn toggle-button text-center">
+                                                <i class="fa-solid fa-bars"></i>
+                                            </button>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="search-box">
+                                                <input type="text" name="" id="" class="search-txt"
+                                                    placeholder="ស្វែងរក...">
+                                                <a class="search-btn" href="#"><i class="fas fa-search"></i></a>
+                                            </div>
+                                        </div>
+                                        <div class="col-7">
+                                            <ul class="topbar-list">
+                                                <li class="topbar-item">
+                                                    <a href="" class="topbar-link">
+                                                        <i class="fa-solid fa-calendar-check"></i>
+                                                        <span>បង្កើតការកក់</span>
+                                                    </a>
+                                                </li>
+                                                <li class="topbar-item">
+                                                    <a href="" class="topbar-link">
+                                                        <i class="fa-solid fa-calendar-check"></i>
+                                                        <span>សរសេរវេជ្ជបញ្ជា</span>
+                                                    </a>
+                                                </li>
+                                                <li class="topbar-item">
+                                                    <a href="" class="topbar-link">
+                                                        <i class="fa-solid fa-calendar-check"></i>
+                                                        <span>បង្កើតរបាយការណ៍</span>
+                                                    </a>
+                                                </li>
+                                                <li class="topbar-item">
+                                                    <a href="" class="topbar-link">
+                                                        <i class="fa-solid fa-bell"></i>
+                                                    </a>
+                                                </li>
+                                                <li class="topbar-item">
+                                                    <a href="" class="topbar-link">
+                                                        <img src="assets/img/10f2d3d57ca203fbfa0a88ab60bf0ef2.jpg" alt="" class="profile-image">
+                                                    </a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+                                        
+
+                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                    </div>
+                    <!-- add patient -->
+                     <div class="add-patient p-md-2">
+                        <div class="row">
+                <div class="col-12 col-lg-10 m-auto">
+                    <div class="card shadow">
+                        <div class="card-header">
+                            <h4>Add Patient</h4>
+                        </div>
+                        <div class="card-body p-4">
+                            <form class="needs-validation" novalidate>
+                                <div class="row g-5">
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">First Name</label>
+                                            <input class="form-control" id="" type="text" placeholder="" aria-label="" required>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">Last Name</label>
+                                            <input class="form-control" id="" type="text" placeholder="" aria-label="" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">Email</label>
+                                            <input class="form-control" id="" type="email" placeholder="" aria-label=""required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">Mobile No</label>
+                                            <input class="form-control" id="" type="tel" placeholder="" aria-label=""required>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">Date Of Birth</label>
+                                            <input class="form-control" id="" type="date" placeholder="" aria-label=""required>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">Patient Imgae</label>
+                                            <input class="form-control" id="" type="file" placeholder="" aria-label=""required>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div>
+                                            <label for="" class="form-label">Flood Droup</label>
+                                            <input class="form-control" id="" type="text" placeholder="" aria-label=""required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-6">
+                                        <label for="" class="form-label me-3 mb-md-3">Gender</label><br>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="gender" value="Male"
+                                                id="" required>
+                                            <label class="form-check-label" for="">
+                                                Male
+                                            </label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="gender" value="Male"
+                                                id="" required>
+                                            <label class="form-check-label" for="">
+                                                Female
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <button type="submit" class="btn btn-primary">Submit Data</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                     </div>
+                </div>
+                 
+            </div>
+        </div>
+
+    </main>
+
+    <footer></footer>
+
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js">
+        
+    </script>
+</body>
+
+</html>

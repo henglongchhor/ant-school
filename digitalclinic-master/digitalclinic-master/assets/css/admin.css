@@ -1,0 +1,214 @@
+@import url("https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --text-color: #fff;
+  --text-primary: #307bc4;
+  --bg-color: #307bc4;
+  --primary: #bfe2f5;
+  --secondary: #317bc493;
+  --accent: #99abc3;
+}
+h1,
+h2,
+h3,
+h4,
+a,
+p,
+span {
+  font-family: "Kantumruy Pro", sans-serif;
+}
+/* font-family: "Kantumruy Pro", sans-serif; */
+aside {
+  background-color: var(--text-color);
+  padding: 20px;
+  height: 100vh;
+  position: relative;
+}
+aside .logo a {
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--text-primary);
+  text-decoration: none;
+  text-align: center;
+  display: block;
+}
+
+aside .profile {
+  padding: 20px 0;
+}
+aside .profile .profile-image {
+  width: 100px;
+  height: 100px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+}
+aside .profile .profile-image img {
+  width: 100%;
+  height: 100%;
+}
+aside .profile .profile-body .profile-name {
+  font-weight: bold;
+  font-size: 24px;
+  text-align: center;
+  margin: 15px 0;
+  color: var(--text-primary);
+}
+aside .profile .profile-body .role {
+  font-size: 17px;
+  font-weight: 500;
+  text-align: center;
+  display: block;
+}
+
+aside .sidebar-list {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0;
+}
+aside .sidebar-list .sidebar-item {
+  list-style: none;
+}
+aside .sidebar-list .sidebar-item .sidebar-link {
+  text-decoration: none;
+  color: var(--text-primary);
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  margin-bottom: 3px;
+  transition: all 0.2s;
+}
+aside .sidebar-list .sidebar-item .sidebar-link.active {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+aside .sidebar-list .sidebar-item .sidebar-link:hover {
+  background-color: var(--accent);
+  color: var(--text-color);
+}
+aside .sidebar-list .sidebar-item .sidebar-link i {
+  width: 20%;
+}
+aside .sidebar-list .sidebar-item .sidebar-link .sidebar-text {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+}
+aside .sidebar-list .sidebar-item .collapse-list {
+  background-color: var(--bg-color);
+  list-style: none;
+}
+aside .sidebar-list .sidebar-item .collapse-list li a {
+  text-decoration: none;
+  color: var(--text-color);
+  display: block;
+  padding: 10px 30px;
+}
+
+
+.topbar {
+  padding: 20px 15px;
+}
+.topbar .toggle-button{
+  color: var(--text-primary);
+  font-size: 24px;
+}
+.search-box {
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  border-radius: 30px;
+  overflow: hidden;
+}
+.search-box .search-txt {
+  outline: none;
+  border: none;
+  width: 80%;
+  height: 100%;
+  padding: 15px 0;
+  padding-left: 20px;
+  font-family: "Kantumruy Pro", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+.search-box .search-txt::placeholder {
+  font-family: "Kantumruy Pro", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+.search-box .search-btn {
+  width: 20%;
+  height: 100%;
+  text-align: center;
+  align-content: center;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  border-radius: 30px;
+  padding: 10px;
+
+}
+
+
+.topbar .topbar-list {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 30px;
+  height: 100%;
+}
+.topbar .topbar-list .topbar-item {
+  list-style-type: none;
+}
+.topbar .topbar-list .topbar-item .topbar-link {
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: 16px;
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+}
+.topbar .topbar-list .topbar-item .topbar-link .profile-image{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+
+.sidebar {
+  transition: width 0.3s ease;
+  overflow: hidden; /* prevents content overflow when shrinking */
+  white-space: nowrap; /* prevents text wrapping during collapse */
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+
+.sidebar aside {
+  transition: opacity 0.3s ease;
+}
+
+.sidebar.collapsed {
+  width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.sidebar.collapsed aside {
+  opacity: 0;
+  pointer-events: none; /* disable clicks when collapsed */
+}
+
+.content-area {
+  transition: all 0.3s ease;
+}

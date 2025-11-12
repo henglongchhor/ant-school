@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clinic Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    h2 {
+      margin: 20px 0 10px;
+    }
+    .chart-container {
+      width: 100%;
+      height: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .row{
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .row > .col-4 {
+      flex: 0 0 32%;
+      box-sizing: border-box;
+      margin-bottom: 20px;
+    }
+    canvas {
+      width: 100% !important;
+      height: 300px !important;
+    
+}
+  </style>
+</head>
+<body>
+
+  <h1>Clinic Control Dashboard</h1>
+
+  <div class="chart-container">
+    <div class="row">
+      <div class="col-4">
+        <!-- Appointments -->
+        <div class="card">
+          <h2>Appointments per Month</h2>
+          <canvas id="appointmentsChart"></canvas>
+        </div>
+      </div>
+
+
+
+      <div class="col-4">
+         <!-- Patients -->
+    <div class="card">
+      <h2>Patients by Gender</h2>
+      <canvas id="patientsChart"></canvas>
+    </div>
+      </div>
+
+
+
+      <div class="col-4">
+      <!-- Doctors -->
+      <div class="card">
+        <h2>Doctors Availability</h2>
+      <canvas id="doctorsChart"></canvas>
+    </div>
+  </div>
+</div>
+</div>
+
+  <script>
+    // Appointments Chart (Bar)
+    const appointmentsCtx = document.getElementById('appointmentsChart').getContext('2d');
+    new Chart(appointmentsCtx, {
+      type: 'bar',
+      data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'],
+        datasets: [{
+          label: 'Appointments',
+          data: [120, 90, 150, 200, 170, 220, 180],
+          backgroundColor: 'rgba(54, 162, 235, 0.6)',
+          borderColor: 'rgba(54, 162, 235, 1)',
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+
+    // Patients Chart (Doughnut)
+    const patientsCtx = document.getElementById('patientsChart').getContext('2d');
+    new Chart(patientsCtx, {
+      type: 'doughnut',
+      data: {
+        labels: ['Male', 'Female', 'Children'],
+        datasets: [{
+          label: 'Patients',
+          data: [300, 400, 120],
+          backgroundColor: [
+            'rgba(54, 162, 235, 0.6)',
+            'rgba(255, 99, 132, 0.6)',
+            'rgba(255, 206, 86, 0.6)'
+          ],
+          borderColor: [
+            'rgba(54, 162, 235, 1)',
+            'rgba(255, 99, 132, 1)',
+            'rgba(255, 206, 86, 1)'
+          ],
+          borderWidth: 1
+        }]
+      },
+      options: { responsive: true }
+    });
+
+    // Doctors Chart (Line)
+    const doctorsCtx = document.getElementById('doctorsChart').getContext('2d');
+    new Chart(doctorsCtx, {
+      type: 'line',
+      data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'],
+        datasets: [{
+          label: 'Available Doctors',
+          data: [10, 12, 11, 14, 13, 15, 16],
+          borderColor: 'rgba(75, 192, 192, 1)',
+          backgroundColor: 'rgba(75, 192, 192, 0.2)',
+          tension: 0.3,
+          fill: true
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
